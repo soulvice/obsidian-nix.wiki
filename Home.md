@@ -4,7 +4,7 @@ Nix derivations for every [Obsidian](https://obsidian.md) community plugin and t
 automatically kept up-to-date from
 [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases).
 
-_Last updated: April 04, 2026_
+_Last updated: April 06, 2026_
 
 ---
 
@@ -54,9 +54,9 @@ nixpkgs.overlays = [
 |--|--|
 | **Plugins packaged** | 2,725 |
 | **Themes packaged** | 416 |
-| **Total plugin downloads** | 110.8M |
+| **Total plugin downloads** | 111.1M |
 | **Most popular plugin** | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) — 5.7M |
-| **Most recently updated** | [Storyteller suite](https://github.com/Maws7140/obsidian-storyteller-suite) — Apr 03, 2026 |
+| **Most recently updated** | [Whisper](https://github.com/nikdanilov/whisper-obsidian-plugin) — Apr 05, 2026 |
 
 ---
 
