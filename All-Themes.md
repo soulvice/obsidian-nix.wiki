@@ -311,7 +311,7 @@
 | [reverie](https://github.com/santiyounger/Reverie-Obsidian-Theme) | `reverie` |  |
 | [Rezin](https://github.com/NicolasGHS/Rezin-theme) | `rezin` |  |
 | [Ribbons](https://github.com/ddspog/obsidian-ribbons-theme) | `ribbons` |  |
-| [Rift](https://github.com/NoahBoos/obsidian-rift) | `rift` |  |
+| [Rift](https://github.com/rifts-obsidian-laboratory/rift) | `rift` |  |
 | [rmaki](https://github.com/luke-rmaki/rmaki-obsidian) | `rmaki` |  |
 | [Robsi](https://github.com/Riffaells/Robsi) | `robsi` | Modern Material Design 3 theme with purple accents and blur effects |
 | [ros-pine-moon](https://github.com/mimishahzad/rose-pine-moon-obsidian) | `ros-pine-moon` |  |
@@ -412,7 +412,7 @@
 | [wombat](https://github.com/hush-hush/obsidian_wombat) | `wombat` |  |
 | [WY Console](https://github.com/Satchelmouth/Obsidian-Theme-WYConsole) | `wy-console` |  |
 | [Wyrd](https://github.com/curio-heart/obsidian-wyrd) | `wyrd` |  |
-| [Xscriptor Theme](https://github.com/xscriptordev/obsidian) | `xscriptor` | A refined literary-inspired theme for Obsidian, featuring EB Garamond typography and flexible customization for any workspace. |
+| [Xscriptor Theme](https://github.com/xscriptor/obsidian) | `xscriptor` | A refined literary-inspired theme for Obsidian, featuring EB Garamond typography and flexible customization for any workspace. |
 | [yin-and-yang](https://github.com/chetachiezikeuzor/Yin-and-Yang-Theme) | `yin-and-yang` |  |
 | [Yue](https://github.com/GixoXYZ/YueObsidian) | `yue` |  |
 | [Zario](https://github.com/nazarioricardo/zario-obsidian) | `zario` |  |
