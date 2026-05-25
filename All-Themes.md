@@ -1,4 +1,4 @@
-# All Themes (521)
+# All Themes (533)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -6,7 +6,7 @@
 | [AAAA](https://github.com/austinsuun/obsidian-AAAA) | `aaaa` |  |
 | [Abate](https://github.com/ricedev10/Abate-theme) | `abate` |  |
 | [Abecedarium](https://github.com/zalenza/Abecedarium-theme) | `abecedarium` |  |
-| [absolutegruv](https://github.com/kkyrusobad/AbsoluteGruv) | `absolutegruv` |  |
+| [AbsoluteGruv](https://github.com/kkyrusobad/AbsoluteGruv) | `absolutegruv` |  |
 | [Abyssal](https://github.com/tazpellegrini/abyssalobsidian) | `abyssal` |  |
 | [Adrenaline](https://github.com/spekulucius/obsidian-adrenaline) | `adrenaline` |  |
 | [Adwaita](https://github.com/birneee/obsidian-adwaita-theme) | `adwaita` |  |
@@ -46,6 +46,7 @@
 | [base2tone](https://github.com/deathau/Base2Tone-For-Obsidian.md) | `base2tone` |  |
 | [Baseline](https://github.com/aaaaalexis/obsidian-baseline) | `baseline` |  |
 | [Behave dark](https://github.com/chrismettal/Obsidian-Behave-dark) | `behave-dark` |  |
+| [Biggs](https://github.com/briancbiggs/biggs-obsidian-theme) | `biggs` |  |
 | [Black](https://github.com/b3h3m0th/black-obsidian-theme) | `black` |  |
 | [blackbird](https://github.com/vanadium23/obsidian-blackbird-theme) | `blackbird` |  |
 | [blobob](https://github.com/kazi-aidah/blobob) | `blobob` |  |
@@ -91,6 +92,7 @@
 | [Comfort Dark](https://github.com/ooopz/obsidianmd-theme-comfort-dark) | `comfort-dark` |  |
 | [comfort-color-dark](https://github.com/obsidian-ezs/obsidian-comfort-color-dark) | `comfort-color-dark` |  |
 | [comfort-smooth](https://github.com/sparklau/comfort-smooth) | `comfort-smooth` |  |
+| [Compline](https://github.com/baileylu121/obsidian-compline) | `compline` |  |
 | [Composer](https://github.com/vran-dev/obsidian-composer) | `composer` |  |
 | [Consolas](https://github.com/pinei/obsidian-consolas-theme) | `consolas` |  |
 | [Cosmic Events](https://github.com/gopeshkachhadiya/Cosmic-Events) | `cosmic-events` |  |
@@ -167,6 +169,7 @@
 | [Flexoki Warm](https://github.com/ofalvai/flexoki-warm) | `flexoki-warm` |  |
 | [Focus](https://github.com/mprojectscode/obsidian-focus-theme) | `focus` |  |
 | [Forest Phosphor](https://github.com/steven-theuerl/forest-phosphor-obsidian) | `forest-phosphor` |  |
+| [Framer](https://github.com/theviviana/Obsidian-Theme-Framer) | `framer` |  |
 | [FreeColors](https://github.com/erulmu/freecolors) | `freecolors` | Customizable Obsidian theme featuring an external HTML Color Engine. Simulate UI elements and Rainbow Folders instantly, then import via JSON. |
 | [Frost](https://github.com/drkpxl/Frost) | `frost` |  |
 | [Fusion](https://github.com/zamsyt/obsidian-fusion) | `fusion` |  |
@@ -181,6 +184,7 @@
 | [Glass Robo](https://github.com/lorens-osman-dev/Glass-Robo) | `glass-robo` |  |
 | [Glassmind](https://github.com/m3hransh/glassmind-obsidian-theme) | `glassmind` |  |
 | [golden-topaz](https://github.com/shaggyfeng/obsidian-Golden-Topaz-theme) | `golden-topaz` |  |
+| [Green Holiday](https://github.com/masa-sumimoto/green-holiday) | `green-holiday` |  |
 | [Green Nightmare](https://github.com/prradox/green-nightmare) | `green-nightmare` |  |
 | [Grounded Tierra](https://github.com/adelaidasofia/obsidian-grounded-tierra) | `grounded-tierra` |  |
 | [Gruber Darker](https://github.com/aduneer/gruber-darker-obsidian) | `gruber-darker` | An Obsidian port of the Gruber Darker theme by rexim. High-contrast colors for focused writing. |
@@ -231,6 +235,7 @@
 | [Litos](https://github.com/zerokei/Litos) | `litos` |  |
 | [lizardmen-zettelkasten](https://github.com/dogwaddle/lizardmen-zettelkasten) | `lizardmen-zettelkasten` |  |
 | [Lorens](https://github.com/lorens-osman-dev/Lorens-Obsidian-Theme) | `lorens` |  |
+| [Lumen](https://github.com/stephanteig/obsidian-lumen) | `lumen` |  |
 | [Lumines](https://github.com/danielkhmara/obsidian-lumines) | `lumines` |  |
 | [LYT Mode](https://github.com/nickmilo/LYT-Mode) | `lyt-mode` |  |
 | [Mado 11](https://github.com/hydescarf/Obsidian-Theme-Mado-11) | `mado-11` |  |
@@ -276,6 +281,7 @@
 | [Mushin](https://github.com/vlad3design/Mushin) | `mushin` | A zen-inspired Obsidian theme embodying the Japanese concept of mushin - a state of no-mind, clarity, and effortless flow. Designed for deep focus and mental tranquility. |
 | [Muted-Blue](https://github.com/hasanthesyrian/Muted-Blue-Obsidian) | `muted-blue` |  |
 | [Myst](https://github.com/mulder3062/Myst) | `myst` |  |
+| [Nebulux](https://github.com/sikoso774/Nebulux) | `nebulux` |  |
 | [Neo](https://github.com/x0aa7i/obsidian-neo) | `neo` |  |
 | [Neo Sploosh](https://github.com/monoooki/obsidian-neo-sploosh-theme) | `neo-sploosh` |  |
 | [Neon Dracula](https://github.com/scbrown/neon-dracula-obsidian) | `neon-dracula` |  |
@@ -303,6 +309,7 @@
 | [Nota Limonada Light](https://github.com/crishood/nota-limonada-light) | `nota-limonada-light` |  |
 | [notation](https://github.com/deathau/Notation-for-Obsidian) | `notation` |  |
 | [Notation 2](https://github.com/bluemoondragon07/obsidian-notation-2) | `notation-2` |  |
+| [Nothing](https://github.com/dashedman/obsidian-nothing-theme) | `nothing` |  |
 | [Notion Style](https://github.com/chonnz/obsidian-notion-style) | `notion-style` | A full Notion-style visual overhaul for Obsidian — typography, code blocks, callouts, tables and more, with light/dark mode support. |
 | [NotSwift](https://github.com/davidjroos/obsidian-notswift) | `notswift` |  |
 | [Nott Dagr](https://github.com/asgardehs/nott-dagr-obsidian) | `nott-dagr` |  |
@@ -322,10 +329,11 @@
 | [Obsidianotion](https://github.com/diegoeis/obsidianotion) | `obsidianotion` |  |
 | [obuntu](https://github.com/dmytrodubinin/Obuntu-theme-for-Obsidian) | `obuntu` |  |
 | [OISTNB](https://github.com/omsandippatil/OISTNB) | `oistnb` |  |
+| [Okudagram](https://github.com/jalad25/Okudagram) | `okudagram` |  |
 | [Old World](https://github.com/double-tilde/old-world-obsidian) | `old-world` |  |
 | [Oldsidian Purple](https://github.com/ltctceplrm/oldsidian-purple) | `oldsidian-purple` |  |
 | [OLED.Black](https://github.com/inc44/OLED.Black) | `oled-black` |  |
-| [Olivier’s Theme](https://github.com/olivierps/Olivier-s-Theme) | `olivier-s-theme` |  |
+| [Olivier’s Theme](https://github.com/olivierps/Olivier-s-Theme) | `olivier-s-theme` | A typography-first, color-system-driven Obsidian theme with unified accent logic, refined reading/editing ergonomics, and extensive plugin integration (Canvas, Kanban, Metadata Menu, Vertical Tabs, Smart Connections, etc.). [file:1] |
 | [Omega](https://github.com/omegacentauri68/Omega-Theme-for-Obsidian) | `omega` |  |
 | [One Oracle Developer](https://github.com/jkvetina/obsidian-one-oracle-developer) | `one-oracle-developer` |  |
 | [OneNice](https://github.com/sunhaloo/OneNice) | `onenice` |  |
@@ -397,7 +405,7 @@
 | [Retroma](https://github.com/emarpiee/Retroma) | `retroma` |  |
 | [RetroNotes](https://github.com/sr-campelo/retronotes) | `retronotes` |  |
 | [RetroOS 98](https://github.com/thepharaohart/Obsidian-RetroOS98) | `retroos-98` |  |
-| [reverie](https://github.com/santiyounger/Reverie-Obsidian-Theme) | `reverie` |  |
+| [Reverie](https://github.com/santiyounger/Reverie-Obsidian-Theme) | `reverie` |  |
 | [Rezin](https://github.com/nicolasghs/Rezin-theme) | `rezin` |  |
 | [Ribbons](https://github.com/ddspog/obsidian-ribbons-theme) | `ribbons` |  |
 | [Rift](https://github.com/rifts-obsidian-laboratory/rift) | `rift` |  |
@@ -420,6 +428,7 @@
 | [Sandover](https://github.com/eliz-abeth/sandover) | `sandover` |  |
 | [Sandstorm](https://github.com/jaysan0/obsidian-sandstorm) | `sandstorm` |  |
 | [Sanguine](https://github.com/satchelmouth/Obsidian-Theme-Sanguine) | `sanguine` |  |
+| [Scriptorium](https://github.com/ouatis/obsidian-scriptorium) | `scriptorium` |  |
 | [Sea Glass](https://github.com/kstew1017/obsidian-sea-glass-theme) | `sea-glass` |  |
 | [Seamless View](https://github.com/gustavosz124/Obsidian-Theme-Seamless-View) | `seamless-view` |  |
 | [Sei](https://github.com/iwa/Sei) | `sei` |  |
@@ -452,12 +461,15 @@
 | [Spy Terminal](https://github.com/ichirofukuda/spy-terminal-theme) | `spy-terminal` |  |
 | [sQdthOne](https://github.com/keithlerner/ObsidianMDsQdthOne) | `sqdthone` |  |
 | [Standard Plus](https://github.com/adamkdean/standard-plus-obsidian-theme) | `standard-plus` |  |
+| [Starlit Abyss](https://github.com/jpcranford/obsidian-theme-StarlitAbyss) | `starlit-abyss` |  |
 | [Strict](https://github.com/nikolai2038/strict-obsidian-theme) | `strict` |  |
 | [subtlegold](https://github.com/kartik-karz/subtlegold-obsidian) | `subtlegold` |  |
 | [suddha](https://github.com/dxcore35/Suddha-theme) | `suddha` |  |
 | [Sunbather](https://github.com/babidisrc/obsidian-sunbather) | `sunbather` |  |
+| [Superflat](https://github.com/foreverwelearn/obsidian-superflat) | `superflat` |  |
 | [synthwave](https://github.com/marcoluzi/obsidian-synthwave) | `synthwave` |  |
 | [Synthwave '84](https://github.com/g2jose/synthwave-84-obsidian-theme) | `synthwave-84` |  |
+| [Synthwave Pro](https://github.com/robertobissanti/obsidian-synthwave-pro) | `synthwave-pro` |  |
 | [Tech001](https://github.com/volodinroman/obsidian-tech001-theme) | `tech001` |  |
 | [Terminal](https://github.com/zcysxy/Obsidian-Terminal-Theme) | `terminal` |  |
 | [Terminal2K](https://github.com/isax785/Terminal2K) | `terminal2k` |  |
@@ -509,7 +521,7 @@
 | [W95](https://github.com/phchang/W95) | `w95` |  |
 | [Warm Burnout](https://github.com/felipefdl/warm-burnout-obsidian) | `warm-burnout` |  |
 | [Warm Springs](https://github.com/brtmax/obsidian-warm-springs) | `warm-springs` |  |
-| [wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
+| [Wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
 | [Wikipedia](https://github.com/bluemoondragon07/Wikipedia-Theme) | `wikipedia` |  |
 | [Willemstad](https://github.com/tingmelvin/willemstad-x) | `willemstad` |  |
 | [Winter Spices](https://github.com/incantatem2/Obsidian-winter-spices) | `winter-spices` |  |
