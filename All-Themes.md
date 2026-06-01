@@ -1,4 +1,4 @@
-# All Themes (533)
+# All Themes (548)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -14,6 +14,7 @@
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
 | [AK Sky Breeze](https://github.com/alokinkal/AK-Sky-Breeze) | `ak-sky-breeze` |  |
 | [al-dente](https://github.com/chad-bennett/al-dente-obsidian-theme) | `al-dente` |  |
+| [Alien](https://github.com/jabaho9523/AlienTheme) | `alien` |  |
 | [Allium](https://github.com/xainapse/Allium) | `allium` |  |
 | [Amber Cathode](https://github.com/bkindler/amber-cathode) | `amber-cathode` |  |
 | [amethyst](https://github.com/cotemaxime/obsidian-amethyst) | `amethyst` |  |
@@ -64,6 +65,7 @@
 | [Brutalist](https://github.com/ducktapekiller/Brutalist) | `brutalist` |  |
 | [bubble-space](https://github.com/Emrie-Candera/Bubble-Space-Theme) | `bubble-space` |  |
 | [Buena Vista](https://github.com/oqipodev/buena-vista-obsidian) | `buena-vista` |  |
+| [Bureau](https://github.com/sonophage/Bureau) | `bureau` |  |
 | [calm nights](https://github.com/yejun-exe/calm-nights) | `calm-nights` |  |
 | [Camena](https://github.com/splendidissimemendax/Camena) | `camena` |  |
 | [Carbon](https://github.com/vhbelvadi/obsidian-carbon) | `carbon` |  |
@@ -111,6 +113,7 @@
 | [Dark Castle](https://github.com/scottgriv/Dark-Castle-Obsidian) | `dark-castle` |  |
 | [Dark Clarity](https://github.com/chenbihao/obsidian-theme-dark-clarity) | `dark-clarity` |  |
 | [Dark Graphite Pie](https://github.com/ryjjin/Obsidian-Dark-Graphite-Pie-theme) | `dark-graphite-pie` |  |
+| [Dark Knight](https://github.com/jabaho9523/DarkKnightTheme) | `dark-knight` |  |
 | [Dark Moss](https://github.com/sergey900553/obsidian_githublike_theme) | `dark-moss` |  |
 | [dark-graphite](https://github.com/bcdavasconcelos/Obsidian-Graphite) | `dark-graphite` |  |
 | [DarkEmber](https://github.com/miz-i/Obsidian-theme-DarkEmber) | `darkember` |  |
@@ -145,6 +148,7 @@
 | [emerald](https://github.com/gracejoseph1236/obsidian-emerald) | `emerald` |  |
 | [Emerald Echo](https://github.com/malcolmmielle/Emerald-Echo) | `emerald-echo` |  |
 | [Emerald Synth](https://github.com/malleroid/emerald-synth-obsidian) | `emerald-synth` |  |
+| [EMRALD](https://github.com/admiral9k/emrald-obsidian-theme) | `emrald` |  |
 | [Encore](https://github.com/carbonateb/obsidian-encore-theme) | `encore` |  |
 | [Enhanced file explorer tree](https://github.com/lennzone/enhanced-file-explorer-tree) | `enhanced-file-explorer-tree` |  |
 | [Ethereon](https://github.com/ethereontheme/obsidian) | `ethereon` |  |
@@ -168,6 +172,7 @@
 | [Flexoki](https://github.com/kepano/flexoki-obsidian) | `flexoki` |  |
 | [Flexoki Warm](https://github.com/ofalvai/flexoki-warm) | `flexoki-warm` |  |
 | [Focus](https://github.com/mprojectscode/obsidian-focus-theme) | `focus` |  |
+| [Folio](https://github.com/elijahchan2019/obsidian-folio-theme) | `folio` |  |
 | [Forest Phosphor](https://github.com/steven-theuerl/forest-phosphor-obsidian) | `forest-phosphor` |  |
 | [Framer](https://github.com/theviviana/Obsidian-Theme-Framer) | `framer` |  |
 | [FreeColors](https://github.com/erulmu/freecolors) | `freecolors` | Customizable Obsidian theme featuring an external HTML Color Engine. Simulate UI elements and Rainbow Folders instantly, then import via JSON. |
@@ -178,6 +183,8 @@
 | [gastown](https://github.com/dogwaddle/obsidian-gastown-theme.md) | `gastown` |  |
 | [gdct](https://github.com/bcdavasconcelos/Obsidian-GDCT) | `gdct` |  |
 | [gdct-dark](https://github.com/bcdavasconcelos/Obsidian-GDCT_Dark) | `gdct-dark` |  |
+| [GitHub Dark Dimmed](https://github.com/rgormley/obsidian-github-dark-dimmed) | `github-dark-dimmed` |  |
+| [GitHub Flavored Markdown](https://github.com/tofrankie/obsidian-gfm-theme) | `github-flavored-markdown` |  |
 | [GitHub Theme](https://github.com/krios2146/obsidian-theme-github) | `github-theme` |  |
 | [GitHubDHC](https://github.com/scottkirvan/GitHubDHC) | `githubdhc` |  |
 | [gitsidian](https://github.com/ismailgunacar/gitsidian) | `gitsidian` |  |
@@ -238,6 +245,7 @@
 | [Lumen](https://github.com/stephanteig/obsidian-lumen) | `lumen` |  |
 | [Lumines](https://github.com/danielkhmara/obsidian-lumines) | `lumines` |  |
 | [LYT Mode](https://github.com/nickmilo/LYT-Mode) | `lyt-mode` |  |
+| [macOS](https://github.com/stefan-imbesi/obsidian-macos-theme) | `macos` |  |
 | [Mado 11](https://github.com/hydescarf/Obsidian-Theme-Mado-11) | `mado-11` |  |
 | [Mado Miniflow](https://github.com/hydescarf/Obsidian-Theme-Mado-Miniflow) | `mado-miniflow` |  |
 | [Makinda](https://github.com/makindajack/makinda-obsidian) | `makinda` | Premium Light + Dark theme with warm orange accents. Auto-switches with system appearance. |
@@ -345,6 +353,7 @@
 | [Osaka Jade](https://github.com/sspaeti/obsidian_osaka_jade) | `osaka-jade` |  |
 | [Oscura](https://github.com/vinitkumar/oscura-obsidian) | `oscura` |  |
 | [Ouroboros](https://github.com/lemon695/obsidian-theme-ouroboros) | `ouroboros` | A clean and elegant Obsidian theme inspired by Things, with warm light and dark palettes, refined typography, and thoughtful customization. |
+| [Owen Graphite](https://github.com/towishy/Owen-Graphite) | `owen-graphite` |  |
 | [Oxygen](https://github.com/davidvkimball/obsidian-oxygen) | `oxygen` |  |
 | [Pale - 淡](https://github.com/hariiy-sys/obsidian-Pale) | `pale` |  |
 | [Palenight](https://github.com/nnniv/palenight.obsidian) | `palenight` |  |
@@ -402,6 +411,7 @@
 | [Reshi](https://github.com/contrapasso3/Reshi) | `reshi` |  |
 | [Retro Terminal](https://github.com/meimakes/obsidian-retro-terminal-theme) | `retro-terminal` |  |
 | [Retro Windows](https://github.com/codeisconfusing/retro-windows-obsidian) | `retro-windows` |  |
+| [retro-larper](https://github.com/hatemecha/retro-larper) | `retro-larper` |  |
 | [Retroma](https://github.com/emarpiee/Retroma) | `retroma` |  |
 | [RetroNotes](https://github.com/sr-campelo/retronotes) | `retronotes` |  |
 | [RetroOS 98](https://github.com/thepharaohart/Obsidian-RetroOS98) | `retroos-98` |  |
@@ -432,6 +442,8 @@
 | [Sea Glass](https://github.com/kstew1017/obsidian-sea-glass-theme) | `sea-glass` |  |
 | [Seamless View](https://github.com/gustavosz124/Obsidian-Theme-Seamless-View) | `seamless-view` |  |
 | [Sei](https://github.com/iwa/Sei) | `sei` |  |
+| [Sequoia](https://github.com/michael-andreuzza/sequoia-obsidian) | `sequoia` |  |
+| [Serendipity](https://github.com/michael-andreuzza/serendipity-obsidian) | `serendipity` |  |
 | [Serenity](https://github.com/bluemoondragon07/Obsidian-Serenity) | `serenity` |  |
 | [Serif](https://github.com/godlyman-bit/Serif) | `serif` |  |
 | [Serika](https://github.com/warrobot10/Serika-for-obsidian) | `serika` |  |
@@ -444,6 +456,7 @@
 | [Simplicity](https://github.com/thiews/obsidian-simplicity) | `simplicity` |  |
 | [Simply Colorful](https://github.com/lorenzopegorari/SimplyColorful) | `simply-colorful` |  |
 | [Slatewave](https://github.com/kevinlangleyjr/obsidian-slatewave) | `slatewave` | Dark slate + teal theme for Obsidian, sharing its palette with the Slatewave VSCode theme and oh-my-posh prompt. Licensed under WTFPL v2. |
+| [Slytherin](https://github.com/matheuszarkov/slytherin) | `slytherin` |  |
 | [Sodalite](https://github.com/tomzorz/Sodalite) | `sodalite` |  |
 | [Soft Paper](https://github.com/nickmilo/soft-paper) | `soft-paper` |  |
 | [Solarized](https://github.com/harmtemolder/obsidian-solarized) | `solarized` |  |
@@ -504,6 +517,7 @@
 | [Vanilla Palettes](https://github.com/gnrlleclerc/Vanilla-Theme-Palettes) | `vanilla-palettes` |  |
 | [Vaporwave Void](https://github.com/mattycm1193-sys/Vaporwave_Void-Dark_Mode-Obsidian_Theme) | `vaporwave-void` |  |
 | [Vauxhall](https://github.com/cyanvoxel/vauxhall-obsidian) | `vauxhall` |  |
+| [Vellum](https://github.com/rohith-am/Obsidian-Vellum) | `vellum` |  |
 | [Velocity](https://github.com/gonzalo-d-sales/obsidian-velocity) | `velocity` |  |
 | [Velvet-Moon](https://github.com/quinta0/Velvet-Moon) | `velvet-moon` |  |
 | [Vercel Obsidian](https://github.com/en3sis/vercel-obsidian) | `vercel-geist` | A clean, modern Obsidian theme inspired by Vercel's design system with dark and light modes |
@@ -535,3 +549,4 @@
 | [Zario](https://github.com/nazarioricardo/zario-obsidian) | `zario` |  |
 | [Zen](https://github.com/laughmaker/Zen) | `zen` |  |
 | [Zenburn](https://github.com/danyim/obsidian-zenburn) | `zenburn` |  |
+| [Zenith](https://github.com/carnalmatrix/obsidian-mantle-zenith) | `zenith` |  |
