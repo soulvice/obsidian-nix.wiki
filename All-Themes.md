@@ -1,4 +1,4 @@
-# All Themes (548)
+# All Themes (559)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -14,11 +14,13 @@
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
 | [AK Sky Breeze](https://github.com/alokinkal/AK-Sky-Breeze) | `ak-sky-breeze` |  |
 | [al-dente](https://github.com/chad-bennett/al-dente-obsidian-theme) | `al-dente` |  |
+| [alice-velvet](https://github.com/kaymade/alice-velvet) | `alice-velvet` |  |
 | [Alien](https://github.com/jabaho9523/AlienTheme) | `alien` |  |
 | [Allium](https://github.com/xainapse/Allium) | `allium` |  |
 | [Amber Cathode](https://github.com/bkindler/amber-cathode) | `amber-cathode` |  |
 | [amethyst](https://github.com/cotemaxime/obsidian-amethyst) | `amethyst` |  |
 | [AMOLED Serenity](https://github.com/darthdemono/AMOLED-Serenity) | `amoled-serenity` |  |
+| [Anarchy](https://github.com/niedzielawieczur/Anarchy) | `anarchy` |  |
 | [Antique Flowers](https://github.com/incantatem2/Obsidian-antique-flowers) | `antique-flowers` |  |
 | [AnuPpuccin](https://github.com/anubisnekhet/AnuPpuccin) | `anuppuccin` |  |
 | [Apatheia](https://github.com/amadeuswm/Obsidian-Apatheia) | `apatheia` |  |
@@ -28,6 +30,7 @@
 | [Arcane](https://github.com/xryul/obsidian-arcane-theme) | `arcane` |  |
 | [ars-magna](https://github.com/mediapathic/obsidian-arsmagna-theme) | `ars-magna` |  |
 | [Arzaba](https://github.com/darioarzaba/Obsidian-Theme-Arzaba) | `arzaba` |  |
+| [Atelier](https://github.com/bsbbera/atelier-obsidian) | `atelier` |  |
 | [atom](https://github.com/kognise/obsidian-atom) | `atom` |  |
 | [Aubade](https://github.com/ducktapekiller/obsidian-aubade) | `aubade` |  |
 | [Auger](https://github.com/davidgolding/obsidian-auger) | `auger` |  |
@@ -65,6 +68,7 @@
 | [Brutalist](https://github.com/ducktapekiller/Brutalist) | `brutalist` |  |
 | [bubble-space](https://github.com/Emrie-Candera/Bubble-Space-Theme) | `bubble-space` |  |
 | [Buena Vista](https://github.com/oqipodev/buena-vista-obsidian) | `buena-vista` |  |
+| [Bumblebee](https://github.com/kulysocc/obsidian-bumblebee) | `bumblebee` |  |
 | [Bureau](https://github.com/sonophage/Bureau) | `bureau` |  |
 | [calm nights](https://github.com/yejun-exe/calm-nights) | `calm-nights` |  |
 | [Camena](https://github.com/splendidissimemendax/Camena) | `camena` |  |
@@ -125,6 +129,7 @@
 | [Dedication 2](https://github.com/modigaphemelo/Dedication-2-Obsidian-Theme) | `dedication-2` |  |
 | [deep submerge](https://github.com/incantatem2/Obsidian-deep-submerge) | `deep-submerge` |  |
 | [deeper work](https://github.com/lucas-fern/obsidian-deeper-work-theme) | `deeper-work` |  |
+| [Deepfield](https://github.com/nbost130/deepfield) | `deepfield` |  |
 | [Dekurai](https://github.com/sergey900553/obsidian_dekurai_theme) | `dekurai` |  |
 | [Delightful](https://github.com/kylesnav/obsidian-delightful) | `delightful` |  |
 | [Densy](https://github.com/eugenesvk/Obsidian-Densy) | `densy` |  |
@@ -171,6 +176,7 @@
 | [flexcyon](https://github.com/bladeacer/flexcyon) | `flexcyon` |  |
 | [Flexoki](https://github.com/kepano/flexoki-obsidian) | `flexoki` |  |
 | [Flexoki Warm](https://github.com/ofalvai/flexoki-warm) | `flexoki-warm` |  |
+| [Flexoki Warmer](https://github.com/sajalverma17/flexoki-warmer) | `flexoki-warmer` |  |
 | [Focus](https://github.com/mprojectscode/obsidian-focus-theme) | `focus` |  |
 | [Folio](https://github.com/elijahchan2019/obsidian-folio-theme) | `folio` |  |
 | [Forest Phosphor](https://github.com/steven-theuerl/forest-phosphor-obsidian) | `forest-phosphor` |  |
@@ -242,6 +248,7 @@
 | [Litos](https://github.com/zerokei/Litos) | `litos` |  |
 | [lizardmen-zettelkasten](https://github.com/dogwaddle/lizardmen-zettelkasten) | `lizardmen-zettelkasten` |  |
 | [Lorens](https://github.com/lorens-osman-dev/Lorens-Obsidian-Theme) | `lorens` |  |
+| [Lucid](https://github.com/bsbbera/lucid-obsidian) | `lucid` |  |
 | [Lumen](https://github.com/stephanteig/obsidian-lumen) | `lumen` |  |
 | [Lumines](https://github.com/danielkhmara/obsidian-lumines) | `lumines` |  |
 | [LYT Mode](https://github.com/nickmilo/LYT-Mode) | `lyt-mode` |  |
@@ -272,6 +279,7 @@
 | [Minimalist Studio](https://github.com/david-troyer/obsidian-theme-minimalist-studio) | `minimalist-studio` |  |
 | [Minimalists Paradise](https://github.com/bellebasso/Minimalists-Paradise) | `minimalists-paradise` |  |
 | [Mint-Breeze](https://github.com/quinta0/Mint-Breeze) | `mint-breeze` |  |
+| [Misty](https://github.com/perinchiang/obsidian-misty-theme) | `misty` |  |
 | [MistyMauve](https://github.com/ravesplash/obsidian-misty-mauve) | `mistymauve` |  |
 | [Modern GenZ Vibedose](https://github.com/omkar-4/Modern-GenZ-Vibedose) | `modern-genz-vibedose` |  |
 | [modern-dark](https://github.com/roberts-code/obsidian-theme-modern-dark) | `modern-dark` |  |
@@ -343,6 +351,7 @@
 | [OLED.Black](https://github.com/inc44/OLED.Black) | `oled-black` |  |
 | [Olivier’s Theme](https://github.com/olivierps/Olivier-s-Theme) | `olivier-s-theme` | A typography-first, color-system-driven Obsidian theme with unified accent logic, refined reading/editing ergonomics, and extensive plugin integration (Canvas, Kanban, Metadata Menu, Vertical Tabs, Smart Connections, etc.). [file:1] |
 | [Omega](https://github.com/omegacentauri68/Omega-Theme-for-Obsidian) | `omega` |  |
+| [One Dark Pro](https://github.com/w4t4r/obsidian-one-dark-pro) | `one-dark-pro` |  |
 | [One Oracle Developer](https://github.com/jkvetina/obsidian-one-oracle-developer) | `one-oracle-developer` |  |
 | [OneNice](https://github.com/sunhaloo/OneNice) | `onenice` |  |
 | [ono-sendai](https://github.com/cannibalox/ono-sendai_obsdn) | `ono-sendai` |  |
@@ -383,6 +392,7 @@
 | [Pomme Notes](https://github.com/mrparalloid/pomme-notes) | `pomme-notes` |  |
 | [Powered by Lancer](https://github.com/sourtarte/Powered-By-Lancer) | `powered-by-lancer` |  |
 | [Powered by Lancer - Retouched](https://github.com/cloopy/Powered-by-Lancer---Retouched) | `powered-by-lancer-retouched` |  |
+| [Praxis](https://github.com/voi-tech/obsidian-praxis) | `praxis` |  |
 | [Primary](https://github.com/primary-theme/obsidian) | `primary` |  |
 | [Prime](https://github.com/rivea0/obsidian-prime) | `prime` |  |
 | [Prism](https://github.com/damiankorcz/Prism-Theme) | `prism` |  |
@@ -550,3 +560,4 @@
 | [Zen](https://github.com/laughmaker/Zen) | `zen` |  |
 | [Zenburn](https://github.com/danyim/obsidian-zenburn) | `zenburn` |  |
 | [Zenith](https://github.com/carnalmatrix/obsidian-mantle-zenith) | `zenith` |  |
+| [Zocean](https://github.com/maniarasan-zuper/obsidian-zocean) | `zocean` |  |
