@@ -1,4 +1,4 @@
-# All Themes (559)
+# All Themes (567)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -14,7 +14,7 @@
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
 | [AK Sky Breeze](https://github.com/alokinkal/AK-Sky-Breeze) | `ak-sky-breeze` |  |
 | [al-dente](https://github.com/chad-bennett/al-dente-obsidian-theme) | `al-dente` |  |
-| [alice-velvet](https://github.com/kaymade/alice-velvet) | `alice-velvet` |  |
+| [Alice Velvet](https://github.com/kaymade/alice-velvet) | `alice-velvet` |  |
 | [Alien](https://github.com/jabaho9523/AlienTheme) | `alien` |  |
 | [Allium](https://github.com/xainapse/Allium) | `allium` |  |
 | [Amber Cathode](https://github.com/bkindler/amber-cathode) | `amber-cathode` |  |
@@ -90,6 +90,7 @@
 | [Cobalt Peacock](https://github.com/dpavaoman/cobalt-peacock-obmd) | `cobalt-peacock` |  |
 | [Cocoa Nook](https://github.com/tttt-k/obsidian-cocoa-nook) | `cocoa-nook` |  |
 | [CodeAzur](https://github.com/orvpagadua/Code-Azur) | `codeazur` |  |
+| [Coding Agent](https://github.com/brightwav3/Coding-Agent-Theme) | `coding-agent` |  |
 | [Coffee](https://github.com/regawaras/Coffee) | `coffee` | Coffee Obsidian theme bringing duality of coffee flavors vibes through its dark (Dark Coffee) and light (Light Coffee) modes. This theme is designed to provide an ergonomic, soothing, and warm feel to your eyes, creating a comfortable working environment. |
 | [Cognia Noir](https://github.com/randomusername21349/cognia-noir) | `cognia-noir` |  |
 | [Colored Candy](https://github.com/erallie/colored-candy) | `colored-candy` |  |
@@ -147,9 +148,11 @@
 | [Dunite](https://github.com/ch0live/dunite) | `dunite` |  |
 | [Dynamic Color](https://github.com/rodydavis/obsidian-dynamic-color) | `dynamic-color` |  |
 | [Ebullientworks](https://github.com/ebullient/obsidian-theme-ebullientworks) | `ebullientworks` |  |
+| [Ecdysis](https://github.com/kodamachameleon/Ecdysis) | `ecdysis` |  |
 | [Eldritch](https://github.com/eldritch-theme/obsidian) | `eldritch` |  |
 | [Elegance Enhanced](https://github.com/victologo/elegance-theme) | `elegance` |  |
 | [Elysian](https://github.com/matothetomato/Elysian) | `elysian` |  |
+| [Ember](https://github.com/rhydlewis/obsidian-ember) | `ember` |  |
 | [emerald](https://github.com/gracejoseph1236/obsidian-emerald) | `emerald` |  |
 | [Emerald Echo](https://github.com/malcolmmielle/Emerald-Echo) | `emerald-echo` |  |
 | [Emerald Synth](https://github.com/malleroid/emerald-synth-obsidian) | `emerald-synth` |  |
@@ -210,6 +213,7 @@
 | [Happy Coding](https://github.com/oneprogramador/ObsidianCodingTheme) | `happy-coding` |  |
 | [Harbor-dark](https://github.com/lucciano-re/Harbor-dark) | `harbor-dark` |  |
 | [harmonic](https://github.com/thiews/Obsidian-Harmonic) | `harmonic` |  |
+| [HearthCode](https://github.com/hearth-code/hearthcode-obsidian) | `hearthcode` |  |
 | [Heboric](https://github.com/nhrrs/heboric-obsidian) | `heboric` |  |
 | [Hidden Grotto](https://github.com/hotandcold245/Hidden-Grotto) | `hidden-grotto` |  |
 | [higlighter](https://github.com/lukauskas/obsidian-highlighter-theme) | `higlighter` |  |
@@ -369,6 +373,7 @@
 | [Panda Syntax](https://github.com/linyanna/panda-syntax-obsidian) | `panda-syntax` |  |
 | [panic-mode](https://github.com/bcdavasconcelos/Obsidian-Panic_Mode) | `panic-mode` |  |
 | [Panorama](https://github.com/magmabits/Panorama-Theme) | `panorama` |  |
+| [Paper Source](https://github.com/brightwav3/obsidian-paper-source-theme) | `paper-source` |  |
 | [Papyrus Nox](https://github.com/bkindler/papyrus-nox) | `papyrus-nox` |  |
 | [Pastel-Yumekawa](https://github.com/noi8282/obsidian-Pastel-Yumekawa-Theme) | `pastel-yumekawa` | パステル系でかわいくてゆめかわなObsidianテーマ |
 | [Pensea](https://github.com/y15865708228-pixel/pensea-theme) | `pensea` |  |
@@ -504,6 +509,7 @@
 | [Tokyo Night](https://github.com/tcmmichaelb139/obsidian-tokyonight) | `tokyo-night` |  |
 | [Tokyo Night Simple](https://github.com/danarnold/tokyonight-simple) | `tokyo-night-simple` |  |
 | [Tokyo Night Storm](https://github.com/arozx/obsidian_tokyo-night-storm) | `tokyo-night-storm` |  |
+| [tokyo-terminal-obsd](https://github.com/tslst/tokyo-terminal-obsd) | `tokyo-terminal-obsd` |  |
 | [Tom's Theme](https://github.com/tomkaygames/Tom-s-Theme) | `tom-s-theme` |  |
 | [Tomorrow](https://github.com/deudz/obsidian-tomorrow-theme) | `tomorrow` |  |
 | [tomorrow-night-bright](https://github.com/gbraad-obsidian/obsidian-tomorrow-night-bright-theme) | `tomorrow-night-bright` |  |
@@ -540,6 +546,7 @@
 | [Virgo](https://github.com/loveminimal/obsidian-theme-virgo) | `virgo` |  |
 | [viridian](https://github.com/mulfok/obsidian-viridian) | `viridian` |  |
 | [Vision](https://github.com/mukhil-g/obsidian-vision) | `vision` | A refined editorial theme. Cream paper with a subtle grid, elegant serif headings, crisp ink accents. |
+| [Void](https://github.com/0crazy-0/obsidian-void) | `void` |  |
 | [Vortex](https://github.com/abhimangs/obsidian-vortex) | `vortex` |  |
 | [VSCode Dark Modern](https://github.com/leozague/obsidian-vscode-dark-plus) | `vscode-dark-modern` |  |
 | [W95](https://github.com/phchang/W95) | `w95` |  |
@@ -549,6 +556,7 @@
 | [Wikipedia](https://github.com/bluemoondragon07/Wikipedia-Theme) | `wikipedia` |  |
 | [Willemstad](https://github.com/tingmelvin/willemstad-x) | `willemstad` |  |
 | [Winter Spices](https://github.com/incantatem2/Obsidian-winter-spices) | `winter-spices` |  |
+| [Wolai](https://github.com/liicos/obsidian-wolai-theme) | `wolai` |  |
 | [wombat](https://github.com/hush-hush/obsidian_wombat) | `wombat` |  |
 | [word_2019](https://github.com/sir-marc-the-scribe/Obsidian-theme---word-office-2019) | `word-2019` |  |
 | [WY Console](https://github.com/satchelmouth/Obsidian-Theme-WYConsole) | `wy-console` |  |
