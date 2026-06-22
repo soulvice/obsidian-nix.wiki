@@ -4,7 +4,7 @@ Nix derivations for every [Obsidian](https://obsidian.md) community plugin and t
 automatically kept up-to-date from
 [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases).
 
-_Last updated: June 15, 2026_
+_Last updated: June 22, 2026_
 
 ---
 
@@ -52,11 +52,11 @@ nixpkgs.overlays = [
 
 | | |
 |--|--|
-| **Plugins packaged** | 4,962 |
-| **Themes packaged** | 567 |
-| **Total plugin downloads** | 123.6M |
+| **Plugins packaged** | 5,190 |
+| **Themes packaged** | 583 |
+| **Total plugin downloads** | 124.1M |
 | **Most popular plugin** | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) — 6.4M |
-| **Most recently updated** | [Stock Blocks](https://github.com/sandypockets/stock-blocks) — Jun 15, 2026 |
+| **Most recently updated** | [Keyshots](https://github.com/krazymanj/obsidian-keyshots) — Jun 21, 2026 |
 
 ---
 
@@ -64,11 +64,11 @@ nixpkgs.overlays = [
 
 | Rank | Name | Package ID | Downloads | Last Updated | Description |
 |------|------|-----------|-----------|--------------|-------------|
-| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | `obsidian-excalidraw-plugin` | 6.4M | Jun 14, 2026 | Sketch Your Mind. Edit and view Excalidraw drawings. Enter the world of 4D Visual PKM. |
-| 2 | [Templater](https://github.com/silentvoid13/Templater) | `templater-obsidian` | 4.6M | Jun 06, 2026 | Advanced templating and automation using handlebars-like syntax. |
+| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | `obsidian-excalidraw-plugin` | 6.4M | Jun 17, 2026 | Sketch Your Mind. Edit and view Excalidraw drawings. Enter the world of 4D Visual PKM. |
+| 2 | [Templater](https://github.com/silentvoid13/Templater) | `templater-obsidian` | 4.7M | Jun 06, 2026 | Advanced templating and automation using handlebars-like syntax. |
 | 3 | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | `dataview` | 4.4M | Apr 07, 2025 | Complex data views for the data-obsessed. |
-| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | `obsidian-tasks-plugin` | 3.6M | Jun 11, 2026 | Track tasks across your vault. Supports due dates, recurring tasks, done dates, sub-set of checklist items, and filtering. |
-| 5 | [Advanced Tables](https://github.com/tgrosinger/advanced-tables-obsidian) | `table-editor-obsidian` | 2.9M | May 13, 2026 | Improved table navigation, formatting, manipulation, and formulas. |
+| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | `obsidian-tasks-plugin` | 3.7M | Jun 16, 2026 | Track tasks across your vault. Supports due dates, recurring tasks, done dates, sub-set of checklist items, and filtering. |
+| 5 | [Advanced Tables](https://github.com/tgrosinger/advanced-tables-obsidian) | `table-editor-obsidian` | 3.0M | May 13, 2026 | Improved table navigation, formatting, manipulation, and formulas. |
 
 ---
 
@@ -76,7 +76,7 @@ nixpkgs.overlays = [
 
 | Page | Description |
 |------|-------------|
-| [[All-Packages]] | All 4,962 plugins — alphabetical, with download stats |
-| [[All-Themes]] | All 567 themes — alphabetical |
+| [[All-Packages]] | All 5,190 plugins — alphabetical, with download stats |
+| [[All-Themes]] | All 583 themes — alphabetical |
 | [[Packages-by-Popularity]] | Plugins ranked by total downloads |
 | [[Packages-by-Last-Updated]] | Most recently updated plugins first |
