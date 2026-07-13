@@ -1,4 +1,4 @@
-# All Themes (618)
+# All Themes (633)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -13,6 +13,7 @@
 | [Adwaita](https://github.com/birneee/obsidian-adwaita-theme) | `adwaita` |  |
 | [Agate](https://github.com/solm0/Agate) | `agate` |  |
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
+| [Air](https://github.com/punkyard/obsidian-theme-air) | `air` |  |
 | [AK Sky Breeze](https://github.com/alokinkal/AK-Sky-Breeze) | `ak-sky-breeze` |  |
 | [al-dente](https://github.com/chad-bennett/al-dente-obsidian-theme) | `al-dente` |  |
 | [Alice Velvet](https://github.com/kaymade/alice-velvet) | `alice-velvet` |  |
@@ -27,6 +28,7 @@
 | [Apatheia](https://github.com/amadeuswm/Obsidian-Apatheia) | `apatheia` |  |
 | [Apathy](https://github.com/czxtm/apathy-obsidian) | `apathy` |  |
 | [Apex](https://github.com/clearlysid/apex) | `apex` |  |
+| [Apple Notes](https://github.com/alexxozo/apple-notes-obsidian) | `apple-notes` |  |
 | [Arcadia](https://github.com/petercartersr/Obsidian-Theme) | `arcadia` |  |
 | [Arcane](https://github.com/xryul/obsidian-arcane-theme) | `arcane` |  |
 | [ars-magna](https://github.com/mediapathic/obsidian-arsmagna-theme) | `ars-magna` |  |
@@ -90,6 +92,7 @@
 | [Cinderpaper](https://github.com/adnan0-im/Obisidian_Cinderpaper) | `cinderpaper` |  |
 | [Citrus Neo](https://github.com/gthelding/obsidian-citrus-neo) | `citrus-neo` |  |
 | [Claude](https://github.com/arun-gajaraj/claude-theme-for-obsidian) | `claude` |  |
+| [Claude Code Orange](https://github.com/kleokl7/Claude-Code-Obsidian-Theme) | `claude-code-orange` |  |
 | [Claude Cream](https://github.com/tttnny/obsidian-claude-cream) | `claude-cream` |  |
 | [Claude Notes](https://github.com/timagestuff/Claude-Notes) | `claude-notes` |  |
 | [Claude Warm](https://github.com/amm10090/claude-warm-obsidian-theme) | `claude-warm` |  |
@@ -108,6 +111,7 @@
 | [comfort-color-dark](https://github.com/obsidian-ezs/obsidian-comfort-color-dark) | `comfort-color-dark` |  |
 | [comfort-smooth](https://github.com/sparklau/comfort-smooth) | `comfort-smooth` |  |
 | [Compline](https://github.com/baileylu121/obsidian-compline) | `compline` |  |
+| [Composed](https://github.com/zjie-wang/obsidian-composed) | `composed` |  |
 | [Composer](https://github.com/vran-dev/obsidian-composer) | `composer` |  |
 | [Consolas](https://github.com/pinei/obsidian-consolas-theme) | `consolas` |  |
 | [Cordyceps](https://github.com/frank-pw/cordyceps) | `cordyceps` |  |
@@ -148,6 +152,8 @@
 | [Desserts](https://github.com/incantatem2/Obsidian-desserts) | `desserts` |  |
 | [DIDADI](https://github.com/fyaic/DIDADI-obsidian-theme) | `didadi` |  |
 | [discordian](https://github.com/radekkozak/discordian) | `discordian` |  |
+| [Dissociated IdentiTea](https://github.com/7eahaus/dissociated-identitea) | `dissociated-identitea` |  |
+| [Docgen](https://github.com/iammaxim/obsidian-docgen-theme) | `docgen` |  |
 | [Dolch](https://github.com/futurecreator/obsidian-dolch-theme) | `dolch` |  |
 | [Dracula Gemini](https://github.com/clbn/dracula-gemini) | `dracula-gemini` |  |
 | [Dracula Official](https://github.com/dracula/obsidian) | `dracula-official` |  |
@@ -198,6 +204,7 @@
 | [Flynt](https://github.com/flynt-theme/flynt-obsidian) | `flynt` | Warm tones. Zero visual noise. |
 | [Focus](https://github.com/mprojectscode/obsidian-focus-theme) | `focus` |  |
 | [Folio](https://github.com/elijahchan2019/obsidian-folio-theme) | `folio` |  |
+| [Football Notes](https://github.com/fyaic/Football-Obsidian-Theme) | `football-notes` |  |
 | [Forest Phosphor](https://github.com/steven-theuerl/forest-phosphor-obsidian) | `forest-phosphor` |  |
 | [Framer](https://github.com/theviviana/Obsidian-Theme-Framer) | `framer` |  |
 | [FreeColors](https://github.com/erulmu/freecolors) | `freecolors` | Customizable Obsidian theme featuring an external HTML Color Engine. Simulate UI elements and Rainbow Folders instantly, then import via JSON. |
@@ -209,6 +216,7 @@
 | [gastown](https://github.com/dogwaddle/obsidian-gastown-theme.md) | `gastown` |  |
 | [gdct](https://github.com/bcdavasconcelos/Obsidian-GDCT) | `gdct` |  |
 | [gdct-dark](https://github.com/bcdavasconcelos/Obsidian-GDCT_Dark) | `gdct-dark` |  |
+| [GeoCities 98](https://github.com/b1rdmania/obsidian-geocities-98) | `geocities-98` |  |
 | [GitHub Dark Dimmed](https://github.com/rgormley/obsidian-github-dark-dimmed) | `github-dark-dimmed` |  |
 | [GitHub Flavored Markdown](https://github.com/tofrankie/obsidian-gfm-theme) | `github-flavored-markdown` |  |
 | [GitHub Theme](https://github.com/krios2146/obsidian-theme-github) | `github-theme` |  |
@@ -223,6 +231,7 @@
 | [Grounded Tierra](https://github.com/adelaidasofia/obsidian-grounded-tierra) | `grounded-tierra` |  |
 | [Gruber Darker](https://github.com/aduneer/gruber-darker-obsidian) | `gruber-darker` | An Obsidian port of the Gruber Darker theme by rexim. High-contrast colors for focused writing. |
 | [Gummy-Revived](https://github.com/winnerwind/gummy-revived) | `gummy-revived` |  |
+| [H2 OS](https://github.com/elijahchan2019/obsidian-h2os-theme) | `h2-os` |  |
 | [Hackthebox](https://github.com/golam71/obsidian-hackthebox) | `hackthebox` |  |
 | [halcyon](https://github.com/dbarenholz/halcyon-obsidian) | `halcyon` |  |
 | [Half-Life](https://github.com/saucy/obsidian-half-life-theme) | `half-life` |  |
@@ -268,6 +277,7 @@
 | [Latsidian](https://github.com/howardzhangdqs/Latsidian) | `latsidian` | A clean LaTeX-style theme for Obsidian based on LaTeX.css |
 | [LatteLogic](https://github.com/kinn00kinn/LatteLogic) | `lattelogic` |  |
 | [Lavender-Mist](https://github.com/quinta0/Lavender-Mist) | `lavender-mist` |  |
+| [Lectern](https://github.com/papaya2k/obsidian-lectern-theme) | `lectern` | Matches the default light and dark appearance of the Lectern markdown viewer: near-black/white chrome with a muted rainbow heading palette. |
 | [Lemons Theme](https://github.com/mprojectscode/obsidian-lemons-theme) | `lemons-theme` |  |
 | [LessWrong](https://github.com/outsidetext/lesswrong-obsidian) | `lesswrong` |  |
 | [Light & Bright](https://github.com/bluemoondragon07/obsidian-light-and-bright-theme) | `light-bright` |  |
@@ -323,6 +333,7 @@
 | [Monokai Syntax](https://github.com/darkings/Obsidian-MonokaiSyntax) | `monokai-syntax` |  |
 | [monokai-filtersun-spectrum](https://github.com/soldni/monokai-filtersun-spectrum) | `monokai-filtersun-spectrum` |  |
 | [moonlight](https://github.com/kartik-karz/moonlight-obsidian) | `moonlight` |  |
+| [MoreMonoColor](https://github.com/alanfgn/obsidian-more-mono-color) | `moremonocolor` |  |
 | [Mulled Wine](https://github.com/incantatem2/Obsidian-mulled-wine) | `mulled-wine` |  |
 | [Museifu Basic](https://github.com/account-not-relevant/museifu-basic-theme) | `museifu-basic` |  |
 | [Mushin](https://github.com/vlad3design/Mushin) | `mushin` | A zen-inspired Obsidian theme embodying the Japanese concept of mushin - a state of no-mind, clarity, and effortless flow. Designed for deep focus and mental tranquility. |
@@ -331,6 +342,7 @@
 | [Nebulux](https://github.com/sikoso774/Nebulux) | `nebulux` |  |
 | [Neo](https://github.com/x0aa7i/obsidian-neo) | `neo` |  |
 | [Neo Sploosh](https://github.com/monoooki/obsidian-neo-sploosh-theme) | `neo-sploosh` |  |
+| [Neon Acid](https://github.com/monapdx/Neon-Acid) | `neon-acid` |  |
 | [Neon Dracula](https://github.com/scbrown/neon-dracula-obsidian) | `neon-dracula` |  |
 | [Neon Dreams](https://github.com/guilhermetagliati/neon-dreams-obsidian-theme) | `neon-dreams` |  |
 | [Neon Synthwave](https://github.com/grjsmith/Neon-Synthwave) | `neon-synthwave` |  |
@@ -438,6 +450,7 @@
 | [Primary Simplified](https://github.com/voi-tech/obsidian-primary-simplified) | `primary-simplified` |  |
 | [Prime](https://github.com/rivea0/obsidian-prime) | `prime` |  |
 | [Prism](https://github.com/damiankorcz/Prism-Theme) | `prism` |  |
+| [Programming Mono](https://github.com/satosprod/programming-mono) | `programming-mono` |  |
 | [Proper Dark](https://github.com/lukasbach/obsidian-proper-dark) | `proper-dark` |  |
 | [Prose](https://github.com/zojer-studio/prose-obsidian) | `prose` |  |
 | [ProtocolBlue](https://github.com/prettyboycosmo/ProtocolBlue) | `protocolblue` |  |
@@ -570,6 +583,7 @@
 | [Tyrone Neon](https://github.com/tyronejosee/tyrone-neon) | `tyrone-neon` |  |
 | [Ukiyo](https://github.com/technerium/obsidian-ukiyo) | `ukiyo` |  |
 | [Ultra Lobster](https://github.com/7368697661/Ultra-Lobster) | `ultra-lobster` |  |
+| [Umbra](https://github.com/kebl3541/Obsidian-Umbra) | `umbra` |  |
 | [Underwater](https://github.com/seniblue/Underwater) | `underwater` |  |
 | [Universitario](https://github.com/wulflo/obsidian-3Sumaq) | `universitario` |  |
 | [ursa](https://github.com/obsidian-ezs/obsidian-ursa) | `ursa` |  |
@@ -599,6 +613,7 @@
 | [VSCode Dark Modern](https://github.com/leozague/obsidian-vscode-dark-plus) | `vscode-dark-modern` |  |
 | [VSCode Light Modern](https://github.com/yangsonhung/obsidian-vscode-light-modern) | `vscode-light-modern` |  |
 | [W95](https://github.com/phchang/W95) | `w95` |  |
+| [Wake Up Samurai](https://github.com/cmdurham/wake_up_samurai) | `wake-up-samurai` |  |
 | [Warm Burnout](https://github.com/felipefdl/warm-burnout-obsidian) | `warm-burnout` |  |
 | [Warm Springs](https://github.com/brtmax/obsidian-warm-springs) | `warm-springs` |  |
 | [Wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
