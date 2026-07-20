@@ -1,4 +1,4 @@
-# All Themes (633)
+# All Themes (647)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -11,6 +11,7 @@
 | [Acovia](https://github.com/fovlin/obsidian-acovia-theme) | `acovia` |  |
 | [Adrenaline](https://github.com/spekulucius/obsidian-adrenaline) | `adrenaline` |  |
 | [Adwaita](https://github.com/birneee/obsidian-adwaita-theme) | `adwaita` |  |
+| [Aera](https://github.com/def-peter/obsidian-aera-theme) | `aera` |  |
 | [Agate](https://github.com/solm0/Agate) | `agate` |  |
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
 | [Air](https://github.com/punkyard/obsidian-theme-air) | `air` |  |
@@ -22,7 +23,9 @@
 | [Amber Cathode](https://github.com/bkindler/amber-cathode) | `amber-cathode` |  |
 | [amethyst](https://github.com/cotemaxime/obsidian-amethyst) | `amethyst` |  |
 | [AMOLED Serenity](https://github.com/darthdemono/AMOLED-Serenity) | `amoled-serenity` |  |
+| [An Old Hope](https://github.com/banastas/an-old-hope-obsidian-theme) | `an-old-hope` |  |
 | [Anarchy](https://github.com/niedzielawieczur/Anarchy) | `anarchy` |  |
+| [Another Nord](https://github.com/qanszer/another-obsidian-nord-theme) | `another-nord` |  |
 | [Antique Flowers](https://github.com/incantatem2/Obsidian-antique-flowers) | `antique-flowers` |  |
 | [AnuPpuccin](https://github.com/anubisnekhet/AnuPpuccin) | `anuppuccin` |  |
 | [Apatheia](https://github.com/amadeuswm/Obsidian-Apatheia) | `apatheia` |  |
@@ -95,6 +98,7 @@
 | [Claude Code Orange](https://github.com/kleokl7/Claude-Code-Obsidian-Theme) | `claude-code-orange` |  |
 | [Claude Cream](https://github.com/tttnny/obsidian-claude-cream) | `claude-cream` |  |
 | [Claude Notes](https://github.com/timagestuff/Claude-Notes) | `claude-notes` |  |
+| [Claude Paper](https://github.com/law-of-cycles/claude-paper-obsidian) | `claude-paper` |  |
 | [Claude Warm](https://github.com/amm10090/claude-warm-obsidian-theme) | `claude-warm` |  |
 | [Clawdia](https://github.com/theshield2594/clawdia-obsidian-theme) | `clawdia` |  |
 | [Cloud Dancer](https://github.com/pierry/obsidian-cloud-dancer-theme) | `cloud-dancer` |  |
@@ -168,6 +172,7 @@
 | [Ebullientworks](https://github.com/ebullient/obsidian-theme-ebullientworks) | `ebullientworks` |  |
 | [Ecdysis](https://github.com/kodamachameleon/Ecdysis) | `ecdysis` |  |
 | [Eldritch](https://github.com/eldritch-theme/obsidian) | `eldritch` |  |
+| [Electrocution](https://github.com/monapdx/Electrocution) | `electrocution` |  |
 | [Elegance Enhanced](https://github.com/victologo/elegance-theme) | `elegance` |  |
 | [Elysian](https://github.com/matothetomato/Elysian) | `elysian` |  |
 | [Ember](https://github.com/rhydlewis/obsidian-ember) | `ember` |  |
@@ -180,6 +185,7 @@
 | [Encore](https://github.com/carbonateb/obsidian-encore-theme) | `encore` |  |
 | [Enhanced Canvas](https://github.com/jimcsuen/Enhanced-Canvas-Theme-for-Obsidian) | `enhanced-canvas` |  |
 | [Enhanced file explorer tree](https://github.com/lennzone/enhanced-file-explorer-tree) | `enhanced-file-explorer-tree` |  |
+| [Esther Inspired](https://github.com/lisitan/esther-obsidian-typora-themes) | `esther-inspired` |  |
 | [Ethereon](https://github.com/ethereontheme/obsidian) | `ethereon` |  |
 | [evangelion](https://github.com/xero/evangelion.obsidian) | `evangelion` |  |
 | [everblush](https://github.com/everblush/Obsidian) | `everblush` |  |
@@ -249,6 +255,7 @@
 | [HoverPopup](https://github.com/cogqod/hoverpopup-obsidian-theme) | `hoverpopup` |  |
 | [hulk](https://github.com/pgalliford/Obsidian-theme-Incredible-Hulk) | `hulk` |  |
 | [Hydra Pressure](https://github.com/monoooki/obsidian-hydra-pressure-theme) | `hydra-pressure` |  |
+| [Hyo](https://github.com/evielync/hyo-theme) | `hyo` |  |
 | [iA Writer](https://github.com/mrowa44/obsidian-ia-writer) | `ia-writer` |  |
 | [iB Writer](https://github.com/whereiswhere/iB-Writer) | `ib-writer` |  |
 | [iceberg](https://github.com/izumin5210/obsidian-iceberg) | `iceberg` |  |
@@ -380,6 +387,7 @@
 | [Novel](https://github.com/toniim/obsidian-novel-theme) | `novel` |  |
 | [Nu Ayu](https://github.com/mrparalloid/nu-ayu) | `nu-ayu` |  |
 | [Nyan](https://github.com/kubixservice/obsidian-nyan-theme) | `nyan` |  |
+| [Oat Latte](https://github.com/giselle-tr/Oat-Latte-Theme-Obsidian) | `oat-latte` |  |
 | [obsdn-dark-rmx](https://github.com/cannibalox/Obsdn-dark-rmx) | `obsdn-dark-rmx` |  |
 | [Obsiddy-In Terminal](https://github.com/leonjacobs-collab/obsidian-terminal-theme) | `obsiddy-in-terminal` |  |
 | [Obsidian gruvbox](https://github.com/insanum/obsidian_gruvbox) | `obsidian-gruvbox` |  |
@@ -402,7 +410,9 @@
 | [One Oracle Developer](https://github.com/jkvetina/obsidian-one-oracle-developer) | `one-oracle-developer` |  |
 | [OneNice](https://github.com/sunhaloo/OneNice) | `onenice` |  |
 | [ono-sendai](https://github.com/cannibalox/ono-sendai_obsdn) | `ono-sendai` |  |
+| [Opal](https://github.com/cyriusweng/opal-theme) | `opal` |  |
 | [Opendian](https://github.com/elijahchan2019/obsidian-opendian-theme) | `opendian` |  |
+| [Opus](https://github.com/opus-oss/obsidian-opus) | `opus` | A cold, monospace-forward theme with a small, consistent color system: one accent, teal for good, clay for warning. A tight set of palettes — cool Prima Materia, stark Nigredo, and warm Citrinitas — in light and dark, with an accent picker and feature toggles via Style Settings. At home on desktop and mobile. |
 | [Orange](https://github.com/afrangi/Obsidian-Theme-Orange) | `orange` |  |
 | [Orange Book Cloth](https://github.com/surprisedduck/obsidian-orange-book-cloth) | `orange-book-cloth` |  |
 | [Oreo](https://github.com/carols12352/Oreo-theme) | `oreo` |  |
@@ -504,6 +514,7 @@
 | [Sandover](https://github.com/eliz-abeth/sandover) | `sandover` |  |
 | [Sandstorm](https://github.com/jaysan0/obsidian-sandstorm) | `sandstorm` |  |
 | [Sanguine](https://github.com/satchelmouth/Obsidian-Theme-Sanguine) | `sanguine` |  |
+| [SAzure Glass](https://github.com/sasecurityn/SAzure-Glass) | `sazure-glass` |  |
 | [Scanline](https://github.com/vforge/obsidian-scanline) | `scanline` |  |
 | [Scriptorium](https://github.com/ouatis/obsidian-scriptorium) | `scriptorium` |  |
 | [Sea Glass](https://github.com/kstew1017/obsidian-sea-glass-theme) | `sea-glass` |  |
@@ -517,7 +528,7 @@
 | [Shade Sanctuary](https://github.com/elevict/Shade-Sanctuary) | `shade-sanctuary` |  |
 | [Shadeflow](https://github.com/artorias305/obsidian-shadeflow) | `shadeflow` |  |
 | [Shiba Inu](https://github.com/faroukx/Obsidian-shiba-inu-theme) | `shiba-inu` |  |
-| [Shimmering Focus](https://github.com/chrisgrieser/shimmering-focus) | `shimmering-focus` | A minimalistic and opinionated Obsidian theme for the keyboard-centric user. |
+| [Shimmering Focus](https://github.com/chrisgrieser/shimmering-focus) | `shimmering-focus` |  |
 | [Silver](https://github.com/wn2try/obsidian-theme-silver) | `silver` |  |
 | [Simple](https://github.com/diegoeis/simple-obsidian) | `simple` |  |
 | [Simplicity](https://github.com/thiews/obsidian-simplicity) | `simplicity` |  |
@@ -526,6 +537,7 @@
 | [Slytherin](https://github.com/matheuszarkov/slytherin) | `slytherin` |  |
 | [Sodalite](https://github.com/tomzorz/Sodalite) | `sodalite` |  |
 | [Soft Paper](https://github.com/nickmilo/soft-paper) | `soft-paper` |  |
+| [Solace](https://github.com/bhavya-dang/solace-obsidian) | `solace` |  |
 | [Solarized](https://github.com/harmtemolder/obsidian-solarized) | `solarized` |  |
 | [Soli Deo Gloria](https://github.com/godlyman-bit/SoliDeoGloria) | `soli-deo-gloria` |  |
 | [solitude](https://github.com/KyleKlus/solitude-obsidian-theme) | `solitude` |  |
@@ -543,6 +555,7 @@
 | [Srcery](https://github.com/soykindabored/srcery-obsidian) | `srcery` |  |
 | [Standard Plus](https://github.com/adamkdean/standard-plus-obsidian-theme) | `standard-plus` |  |
 | [Starlit Abyss](https://github.com/jpcranford/obsidian-theme-StarlitAbyss) | `starlit-abyss` |  |
+| [steam](https://github.com/artin0r/steam-theme-obsidian) | `steam` |  |
 | [Strict](https://github.com/nikolai2038/strict-obsidian-theme) | `strict` |  |
 | [subtlegold](https://github.com/kartik-karz/subtlegold-obsidian) | `subtlegold` |  |
 | [suddha](https://github.com/dxcore35/Suddha-theme) | `suddha` |  |
@@ -617,6 +630,7 @@
 | [Warm Burnout](https://github.com/felipefdl/warm-burnout-obsidian) | `warm-burnout` |  |
 | [Warm Springs](https://github.com/brtmax/obsidian-warm-springs) | `warm-springs` |  |
 | [Wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
+| [WeiYa](https://github.com/weiya9511/weiya-obsidian-theme) | `weiya` |  |
 | [Wide View](https://github.com/jkraccoon/obsidian-wide-view) | `wide-view` |  |
 | [Wikipedia](https://github.com/bluemoondragon07/Wikipedia-Theme) | `wikipedia` |  |
 | [Willemstad](https://github.com/tingmelvin/willemstad-x) | `willemstad` |  |
