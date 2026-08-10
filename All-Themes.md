@@ -1,4 +1,4 @@
-# All Themes (676)
+# All Themes (693)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -12,6 +12,7 @@
 | [Adrenaline](https://github.com/spekulucius/obsidian-adrenaline) | `adrenaline` |  |
 | [Adwaita](https://github.com/birneee/obsidian-adwaita-theme) | `adwaita` |  |
 | [Aera](https://github.com/def-peter/obsidian-aera-theme) | `aera` |  |
+| [Aether Core](https://github.com/cosmicseafox/Aether-Core) | `aether-core` |  |
 | [Agate](https://github.com/solm0/Agate) | `agate` |  |
 | [aged whisky](https://github.com/incantatem2/Obsidian-aged-whisky) | `aged-whisky` |  |
 | [Air](https://github.com/punkyard/obsidian-theme-air) | `air` |  |
@@ -21,6 +22,7 @@
 | [Alien](https://github.com/jabaho9523/AlienTheme) | `alien` |  |
 | [Allium](https://github.com/xainapse/Allium) | `allium` |  |
 | [Amber Cathode](https://github.com/bkindler/amber-cathode) | `amber-cathode` |  |
+| [Amber Glass Phosphor](https://github.com/egellman89/Amber-Glass-Phosphor) | `amber-glass-phosphor` |  |
 | [amethyst](https://github.com/cotemaxime/obsidian-amethyst) | `amethyst` |  |
 | [AMOLED Serenity](https://github.com/darthdemono/AMOLED-Serenity) | `amoled-serenity` |  |
 | [An Old Hope](https://github.com/banastas/an-old-hope-obsidian-theme) | `an-old-hope` |  |
@@ -75,6 +77,7 @@
 | [Bossidian](https://github.com/bosselijah/bossidian) | `bossidian` | Modern dark writing experience! |
 | [Brainhack](https://github.com/spekulucius/obsidian-brainhack) | `brainhack` |  |
 | [Brutal Gum](https://github.com/moyf/obsidian-gumroad-theme) | `brutal-gum` |  |
+| [BrutalGarden](https://github.com/rustam-aka-rust/obsidian-brutalgarden) | `brutalgarden` |  |
 | [Brutalism](https://github.com/abrahambahez/Brutalism) | `brutalism` |  |
 | [Brutalist](https://github.com/ducktapekiller/Brutalist) | `brutalist` |  |
 | [bubble-space](https://github.com/Emrie-Candera/Bubble-Space-Theme) | `bubble-space` |  |
@@ -91,9 +94,11 @@
 | [carpe-noctem](https://github.com/operator-axel/obsdian_theme--Carpe_Noctem) | `carpe-noctem` |  |
 | [Catppuccin](https://github.com/catppuccin/obsidian) | `catppuccin` |  |
 | [Catthode](https://github.com/catthode/obsidian) | `catthode` | From CRT to OLED. Bringing warmth back to a world of cold themes. |
+| [Celestial Abyss](https://github.com/cosmicseafox/Celestial-Abyss) | `celestial-abyss` |  |
 | [Celestial Night](https://github.com/bluemoondragon07/Obsidian-Celestial-Night-Theme) | `celestial-night` |  |
 | [cendre](https://github.com/aejkatappaja/cendre-obsidian) | `cendre` |  |
 | [charcoal](https://github.com/bcdavasconcelos/Obsidian-Charcoal) | `charcoal` |  |
+| [cheers](https://github.com/jdjshhc/cheers) | `cheers` |  |
 | [chiaroscuroflow](https://github.com/quinta0/chiaroscuroflow) | `chiaroscuroflow` |  |
 | [Cinderpaper](https://github.com/adnan0-im/Obisidian_Cinderpaper) | `cinderpaper` |  |
 | [Citrus Neo](https://github.com/gthelding/obsidian-citrus-neo) | `citrus-neo` |  |
@@ -136,6 +141,7 @@
 | [Cybertron](https://github.com/nickmilo/Cybertron) | `cybertron` |  |
 | [Cybertron Shifted](https://github.com/jorgedmundo/cybertron-shifted) | `cybertron-shifted` |  |
 | [cybrcore](https://github.com/cybrcore/cybr-obsidian) | `cybrcore` |  |
+| [Daily Press](https://github.com/preval85/obsidian-daily-press) | `daily-press` | Thermal receipt & newsprint aesthetic: monochrome high-contrast theme with monospace receipt typography and serif newspaper headlines. |
 | [Dark Castle](https://github.com/scottgriv/Dark-Castle-Obsidian) | `dark-castle` |  |
 | [Dark Clarity](https://github.com/chenbihao/obsidian-theme-dark-clarity) | `dark-clarity` |  |
 | [Dark Graphite Pie](https://github.com/ryjjin/Obsidian-Dark-Graphite-Pie-theme) | `dark-graphite-pie` |  |
@@ -151,6 +157,7 @@
 | [Dayspring](https://github.com/erykwalder/dayspring-theme) | `dayspring` |  |
 | [Dedication](https://github.com/modigaphemelo/Dedication-obsidian-theme) | `dedication` |  |
 | [Dedication 2](https://github.com/modigaphemelo/Dedication-2-Obsidian-Theme) | `dedication-2` |  |
+| [Deep Space Glass](https://github.com/lclaboissiere-oss/deep-space-glass) | `deep-space-glass` |  |
 | [deep submerge](https://github.com/incantatem2/Obsidian-deep-submerge) | `deep-submerge` |  |
 | [deeper work](https://github.com/lucas-fern/obsidian-deeper-work-theme) | `deeper-work` |  |
 | [Deepfield](https://github.com/nbost130/deepfield) | `deepfield` |  |
@@ -218,6 +225,7 @@
 | [Football Notes](https://github.com/fyaic/Football-Obsidian-Theme) | `football-notes` |  |
 | [Forest Phosphor](https://github.com/steven-theuerl/forest-phosphor-obsidian) | `forest-phosphor` |  |
 | [ForestRest](https://github.com/fengmz/ForestRest) | `forestrest` |  |
+| [Forgotten Golden Sanctuary](https://github.com/cosmicseafox/Forgotten-Golden-Sanctuary) | `forgotten-golden-sanctuary` | Dark fantasy theme inspired by forgotten royal archives, candlelight and black obsidian. |
 | [Framer](https://github.com/theviviana/Obsidian-Theme-Framer) | `framer` |  |
 | [FreeColors](https://github.com/erulmu/freecolors) | `freecolors` | Customizable Obsidian theme featuring an external HTML Color Engine. Simulate UI elements and Rainbow Folders instantly, then import via JSON. |
 | [Frost](https://github.com/drkpxl/Frost) | `frost` |  |
@@ -229,6 +237,7 @@
 | [gdct](https://github.com/bcdavasconcelos/Obsidian-GDCT) | `gdct` |  |
 | [gdct-dark](https://github.com/bcdavasconcelos/Obsidian-GDCT_Dark) | `gdct-dark` |  |
 | [GeoCities 98](https://github.com/b1rdmania/obsidian-geocities-98) | `geocities-98` |  |
+| [Geode Black Opal](https://github.com/cosmicseafox/Geode-Black-Opal) | `geode-black-opal` |  |
 | [GitHub Dark Dimmed](https://github.com/rgormley/obsidian-github-dark-dimmed) | `github-dark-dimmed` |  |
 | [GitHub Flavored Markdown](https://github.com/tofrankie/obsidian-gfm-theme) | `github-flavored-markdown` |  |
 | [GitHub Theme](https://github.com/krios2146/obsidian-theme-github) | `github-theme` |  |
@@ -277,6 +286,7 @@
 | [ITS Theme](https://github.com/slrvb/Obsidian--ITS-Theme) | `its-theme` |  |
 | [Jolly Holly](https://github.com/incantatem2/Obsidian-jolly-holly) | `jolly-holly` |  |
 | [Jotter](https://github.com/lnbgc/obsidian-jotter) | `jotter` |  |
+| [Kage](https://github.com/workingyuanyuan/obsidian-kage-theme) | `kage` |  |
 | [Kakano](https://github.com/isaacfreeman/kakano-obsidian-theme) | `kakano` |  |
 | [Kami Reader](https://github.com/kkenny0/obsidian-kami) | `kami-reader` |  |
 | [Kanagawa](https://github.com/sspaeti/obsidian_kanagawa) | `kanagawa` |  |
@@ -368,6 +378,7 @@
 | [Neon Acid](https://github.com/monapdx/Neon-Acid) | `neon-acid` |  |
 | [Neon Dracula](https://github.com/scbrown/neon-dracula-obsidian) | `neon-dracula` |  |
 | [Neon Dreams](https://github.com/guilhermetagliati/neon-dreams-obsidian-theme) | `neon-dreams` |  |
+| [Neon Night](https://github.com/sto3iv/Neon-Night) | `neon-night` |  |
 | [Neon Synthwave](https://github.com/grjsmith/Neon-Synthwave) | `neon-synthwave` |  |
 | [Neovim](https://github.com/slavafyi/obsidian-neovim) | `neovim` |  |
 | [nerv](https://github.com/ethanthatonekid/obsidian-nerv) | `nerv` | An industrial brutalist command center interface for Obsidian. |
@@ -387,6 +398,8 @@
 | [Noctis](https://github.com/konnta0/obsidian-noctis-theme) | `noctis` | A theme for Obsidian based on Noctis' VS Code theme. |
 | [Noctis Family](https://github.com/baylesj/obsidian-noctis-family) | `noctis-family` |  |
 | [Noctis Viola](https://github.com/konnta0/obsidian-noctis-viola-theme) | `noctis-viola` | A theme for Obsidian based on Noctis Viola VS Code theme. |
+| [noesis](https://github.com/k2ak3n/noesis) | `noesis` |  |
+| [Noir Void](https://github.com/cosmicseafox/noir-void) | `noir-void` |  |
 | [Nord](https://github.com/lucas-haux/Nord) | `nord` |  |
 | [Nordic](https://github.com/natowb/obsidian-nordic) | `nordic` |  |
 | [Northern-Sky](https://github.com/quinta0/Northern-Sky) | `northern-sky` |  |
@@ -505,6 +518,7 @@
 | [RedShift - OLED Blue Light Filter](https://github.com/norderan/RedShift-obsidian-theme) | `redshift-oled-blue-light-filter` |  |
 | [Refined Default](https://github.com/faisaltamanojr/Refined-Default) | `refined-default` |  |
 | [Reshi](https://github.com/contrapasso3/Reshi) | `reshi` |  |
+| [Retro OS](https://github.com/preval85/obsidian-retro-os) | `retro-os` |  |
 | [Retro Relay](https://github.com/rahelaq/retro-relay) | `retro-relay` |  |
 | [Retro Terminal](https://github.com/meimakes/obsidian-retro-terminal-theme) | `retro-terminal` |  |
 | [Retro Windows](https://github.com/codeisconfusing/retro-windows-obsidian) | `retro-windows` |  |
@@ -551,6 +565,7 @@
 | [Shadeflow](https://github.com/artorias305/obsidian-shadeflow) | `shadeflow` |  |
 | [Shiba Inu](https://github.com/faroukx/Obsidian-shiba-inu-theme) | `shiba-inu` |  |
 | [Shimmering Focus](https://github.com/chrisgrieser/shimmering-focus) | `shimmering-focus` |  |
+| [Silence](https://github.com/adoveil/obsidian-silence-theme) | `silence` |  |
 | [Silver](https://github.com/wn2try/obsidian-theme-silver) | `silver` |  |
 | [Simple](https://github.com/diegoeis/simple-obsidian) | `simple` |  |
 | [Simplicity](https://github.com/thiews/obsidian-simplicity) | `simplicity` |  |
@@ -589,6 +604,7 @@
 | [synthwave](https://github.com/marcoluzi/obsidian-synthwave) | `synthwave` |  |
 | [Synthwave '84](https://github.com/g2jose/synthwave-84-obsidian-theme) | `synthwave-84` |  |
 | [Synthwave Pro](https://github.com/robertobissanti/obsidian-synthwave-pro) | `synthwave-pro` |  |
+| [tbdl](https://github.com/ledokter/obsidian-tbdl-theme) | `tbdl` |  |
 | [Tech001](https://github.com/volodinroman/obsidian-tech001-theme) | `tech001` |  |
 | [termina](https://github.com/xevrion/obsidian-termina) | `termina` |  |
 | [Terminal](https://github.com/zcysxy/Obsidian-Terminal-Theme) | `terminal` |  |
@@ -636,7 +652,7 @@
 | [Velocity](https://github.com/gonzalo-d-sales/obsidian-velocity) | `velocity` |  |
 | [Velvet-Moon](https://github.com/quinta0/Velvet-Moon) | `velvet-moon` |  |
 | [Vercel Obsidian](https://github.com/en3sis/vercel-obsidian) | `vercel-geist` | A clean, modern Obsidian theme inspired by Vercel's design system with dark and light modes |
-| [Vesnea Vibe](https://github.com/seavalanche/vesnea-obsidian-theme) | `vesnea-vibe` |  |
+| [Vesnea's Obsidian Theme](https://github.com/seavalanche/vesnea-obsidian-theme) | `vesnea-vibe` |  |
 | [Vesper](https://github.com/omarrashad/obsidian-vesper) | `vesper` |  |
 | [Vesper Golden](https://github.com/everydayapps/vesper-golden) | `vesper-golden` |  |
 | [Vesper-Sandstorm](https://github.com/xeome/obsidian-vesper-sandstorm) | `vesper-sandstorm` |  |
@@ -649,6 +665,7 @@
 | [Vision](https://github.com/mukhil-g/obsidian-vision) | `vision` | A refined editorial theme. Cream paper with a subtle grid, elegant serif headings, crisp ink accents. |
 | [Vitela](https://github.com/nicolascereijo/obsidian-vitela) | `vitela` |  |
 | [Void](https://github.com/0crazy-0/obsidian-void) | `void` |  |
+| [Volcanic Vein Lava](https://github.com/cosmicseafox/Volcanic-Vein-Lava) | `volcanic-vein-lava` |  |
 | [Vortex](https://github.com/abhimangs/obsidian-vortex) | `vortex` |  |
 | [VSCode 2026](https://github.com/yangsonhung/obsidian-vscode-2026) | `vscode-2026` |  |
 | [VSCode Dark Modern](https://github.com/leozague/obsidian-vscode-dark-plus) | `vscode-dark-modern` |  |
