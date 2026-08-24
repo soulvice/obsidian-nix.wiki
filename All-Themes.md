@@ -1,4 +1,4 @@
-# All Themes (711)
+# All Themes (723)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -100,6 +100,7 @@
 | [Celestial Abyss](https://github.com/cosmicseafox/Celestial-Abyss) | `celestial-abyss` |  |
 | [Celestial Night](https://github.com/bluemoondragon07/Obsidian-Celestial-Night-Theme) | `celestial-night` |  |
 | [cendre](https://github.com/aejkatappaja/cendre-obsidian) | `cendre` |  |
+| [Cephi](https://github.com/saykig/cephi) | `cephi` |  |
 | [charcoal](https://github.com/bcdavasconcelos/Obsidian-Charcoal) | `charcoal` |  |
 | [cheers](https://github.com/jdjshhc/cheers) | `cheers` |  |
 | [chiaroscuroflow](https://github.com/quinta0/chiaroscuroflow) | `chiaroscuroflow` |  |
@@ -147,6 +148,7 @@
 | [Cybertron Shifted](https://github.com/jorgedmundo/cybertron-shifted) | `cybertron-shifted` |  |
 | [cybrcore](https://github.com/cybrcore/cybr-obsidian) | `cybrcore` |  |
 | [Daily Press](https://github.com/preval85/obsidian-daily-press) | `daily-press` | Thermal receipt & newsprint aesthetic: monochrome high-contrast theme with monospace receipt typography and serif newspaper headlines. |
+| [Danxia](https://github.com/haopenglau/obsidian-danxia-theme) | `danxia` |  |
 | [Dark Castle](https://github.com/scottgriv/Dark-Castle-Obsidian) | `dark-castle` |  |
 | [Dark Clarity](https://github.com/chenbihao/obsidian-theme-dark-clarity) | `dark-clarity` |  |
 | [Dark Graphite Pie](https://github.com/ryjjin/Obsidian-Dark-Graphite-Pie-theme) | `dark-graphite-pie` |  |
@@ -193,8 +195,11 @@
 | [Eldritch](https://github.com/eldritch-theme/obsidian) | `eldritch` |  |
 | [Electrocution](https://github.com/monapdx/Electrocution) | `electrocution` |  |
 | [Elegance Enhanced](https://github.com/victologo/elegance-theme) | `elegance` |  |
+| [Elegance froide](https://github.com/rifts-obsidian-laboratory/theme-elegance-froide) | `elegance-froide` |  |
+| [Elementra](https://github.com/cosmicseafox/Elementra) | `elementra` |  |
 | [Elysian](https://github.com/matothetomato/Elysian) | `elysian` |  |
 | [Ember](https://github.com/rhydlewis/obsidian-ember) | `ember` |  |
+| [Ember Glazz](https://github.com/sasecurityn/Ember-Glazz) | `ember-glazz` |  |
 | [Ember Graphite](https://github.com/hpdipto/obsidian-ember) | `ember-graphite` |  |
 | [emerald](https://github.com/gracejoseph1236/obsidian-emerald) | `emerald` |  |
 | [Emerald Echo](https://github.com/malcolmmielle/Emerald-Echo) | `emerald-echo` |  |
@@ -214,6 +219,7 @@
 | [Everforest Enchanted](https://github.com/fireisgood/obsidian-everforest-enchanted) | `everforest-enchanted` |  |
 | [Everforest Spruce](https://github.com/vupdivup/obsidian-everforest-spruce) | `everforest-spruce` |  |
 | [Evergreen-Shadow](https://github.com/quinta0/Evergreen-Shadow) | `evergreen-shadow` |  |
+| [Evernote-Like](https://github.com/diogobsfsilva-glitch/obsidian-evernote-like-theme) | `evernote-like` |  |
 | [EvilRed](https://github.com/tu2-atmanand/EvilRed-ObsidianTheme) | `evilred` |  |
 | [Exotic](https://github.com/jzcurious/obsidian-theme-exotic-original) | `exotic` |  |
 | [Faded](https://github.com/joshkasap/Obsidian-Faded-Theme) | `faded` |  |
@@ -329,6 +335,7 @@
 | [Lucid](https://github.com/bsbbera/lucid-obsidian) | `lucid` |  |
 | [Lucy](https://github.com/gabrielbacha/Obsidian-Lucy) | `lucy` |  |
 | [Lumen](https://github.com/stephanteig/obsidian-lumen) | `lumen` |  |
+| [Lumen Glass](https://github.com/paddychenc75/obsidian-lumen) | `lumen-glass` |  |
 | [Lumines](https://github.com/danielkhmara/obsidian-lumines) | `lumines` |  |
 | [LYT Mode](https://github.com/nickmilo/LYT-Mode) | `lyt-mode` |  |
 | [macOS](https://github.com/stefan-imbesi/obsidian-macos-theme) | `macos` |  |
@@ -366,6 +373,7 @@
 | [MistyMauve](https://github.com/ravesplash/obsidian-misty-mauve) | `mistymauve` |  |
 | [Modern GenZ Vibedose](https://github.com/omkar-4/Modern-GenZ-Vibedose) | `modern-genz-vibedose` |  |
 | [modern-dark](https://github.com/roberts-code/obsidian-theme-modern-dark) | `modern-dark` |  |
+| [MoLan](https://github.com/czunique/obsidian-molan) | `molan` |  |
 | [Monkey King](https://github.com/leapsurge/Monkey-King) | `monkey-king` | A Chinese-first Obsidian theme inspired by the cel-animation style of Havoc in Heaven, with dual scene presets and advanced typography settings. |
 | [mono black (monochrome, charcoal)](https://github.com/zechartiahsaher/obsidian-mono-black) | `mono-black-monochrome-charcoal` |  |
 | [Mono High Contrast](https://github.com/manuelcoca/obsidian-mono-high-contrast-theme) | `mono-high-contrast` |  |
@@ -425,6 +433,7 @@
 | [NotSwift](https://github.com/davidjroos/obsidian-notswift) | `notswift` |  |
 | [Nott Dagr](https://github.com/asgardehs/nott-dagr-obsidian) | `nott-dagr` |  |
 | [Nous](https://github.com/islgl/nous-obsidian-theme) | `nous` | A warm, literary Obsidian theme that blends Claude's editorial aesthetic with LaTeX academic typography. Parchment-toned surfaces, serif headlines, theorem-style callouts, and booktabs tables turn your vault into a scholar's paper. |
+| [Nous Research](https://github.com/nilederg/Obsidian-Nous-Research-Theme) | `nous-research` |  |
 | [Novadust](https://github.com/mmartamg/novadust-obsidian) | `novadust` |  |
 | [Novel](https://github.com/toniim/obsidian-novel-theme) | `novel` |  |
 | [Nu Ayu](https://github.com/mrparalloid/nu-ayu) | `nu-ayu` |  |
@@ -507,6 +516,7 @@
 | [Primary](https://github.com/primary-theme/obsidian) | `primary` |  |
 | [Primary Simplified](https://github.com/voi-tech/obsidian-primary-simplified) | `primary-simplified` |  |
 | [Prime](https://github.com/rivea0/obsidian-prime) | `prime` |  |
+| [Primidian](https://github.com/shivu516/Primidian) | `primidian` |  |
 | [Prism](https://github.com/damiankorcz/Prism-Theme) | `prism` |  |
 | [Programming Mono](https://github.com/satosprod/programming-mono) | `programming-mono` |  |
 | [Proper Dark](https://github.com/lukasbach/obsidian-proper-dark) | `proper-dark` |  |
@@ -669,6 +679,7 @@
 | [Velocity](https://github.com/gonzalo-d-sales/obsidian-velocity) | `velocity` |  |
 | [Velvet-Moon](https://github.com/quinta0/Velvet-Moon) | `velvet-moon` |  |
 | [Vercel Obsidian](https://github.com/en3sis/vercel-obsidian) | `vercel-geist` | A clean, modern Obsidian theme inspired by Vercel's design system with dark and light modes |
+| [Verso](https://github.com/linuz90/obsidian-verso) | `verso` |  |
 | [Vesnea's Obsidian Theme](https://github.com/seavalanche/vesnea-obsidian-theme) | `vesnea-vibe` |  |
 | [Vesper](https://github.com/omarrashad/obsidian-vesper) | `vesper` |  |
 | [Vesper Golden](https://github.com/everydayapps/vesper-golden) | `vesper-golden` |  |
@@ -690,6 +701,7 @@
 | [W95](https://github.com/phchang/W95) | `w95` |  |
 | [Wake Up Samurai](https://github.com/cmdurham/wake_up_samurai) | `wake-up-samurai` |  |
 | [Warm Burnout](https://github.com/felipefdl/warm-burnout-obsidian) | `warm-burnout` |  |
+| [Warm Paper](https://github.com/andymdh/warm-paper) | `warm-paper` |  |
 | [Warm Springs](https://github.com/brtmax/obsidian-warm-springs) | `warm-springs` |  |
 | [WarmRice](https://github.com/jmj-eo/obsidian-warmrice) | `warmrice` |  |
 | [Wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
