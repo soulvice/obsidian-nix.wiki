@@ -1,4 +1,4 @@
-# All Themes (776)
+# All Themes (801)
 
 | Name | Package ID | Description |
 |------|-----------|-------------|
@@ -30,6 +30,7 @@
 | [An Old Hope](https://github.com/banastas/an-old-hope-obsidian-theme) | `an-old-hope` |  |
 | [Anarchy](https://github.com/niedzielawieczur/Anarchy) | `anarchy` |  |
 | [Anatomy Nocturne](https://github.com/cosmicseafox/anatomy-nocturne) | `anatomy-nocturne` |  |
+| [Animal Island](https://github.com/arden-kfc/obsidian-theme-animal-island) | `animal-island` |  |
 | [Another Nord](https://github.com/qanszer/another-obsidian-nord-theme) | `another-nord` |  |
 | [Antique Flowers](https://github.com/incantatem2/Obsidian-antique-flowers) | `antique-flowers` |  |
 | [AnuPpuccin](https://github.com/anubisnekhet/AnuPpuccin) | `anuppuccin` |  |
@@ -49,6 +50,7 @@
 | [Auger](https://github.com/davidgolding/obsidian-auger) | `auger` |  |
 | [Aura](https://github.com/shadowash8/obsidian-aura) | `aura` |  |
 | [Aura Dark](https://github.com/possibly-not/obsidian-aura-theme) | `aura-dark` |  |
+| [AURENYX](https://github.com/aurenyx-lab/aurenyx-obsidian) | `aurenyx` |  |
 | [aurora](https://github.com/auroral-ui/aurora-obsidian-md) | `aurora` |  |
 | [Aurora Glass](https://github.com/otmivi/aurora_glass) | `aurora-glass` |  |
 | [Aurora-Twilight](https://github.com/quinta0/Aurora-Twilight) | `aurora-twilight` |  |
@@ -65,11 +67,15 @@
 | [Base16 Default Dark](https://github.com/flowing-abyss/obsidian-base16-default-dark) | `base16-default-dark` |  |
 | [base2tone](https://github.com/deathau/Base2Tone-For-Obsidian.md) | `base2tone` |  |
 | [Baseline](https://github.com/aaaaalexis/obsidian-baseline) | `baseline` |  |
+| [Bear Style](https://github.com/cherishh/obsidian-bear-style) | `bear-style` |  |
+| [Bee](https://github.com/nachitoe/Bee-Obsidian-Theme) | `bee` |  |
 | [Behave dark](https://github.com/chrismettal/Obsidian-Behave-dark) | `behave-dark` |  |
 | [Biggs](https://github.com/briancbiggs/biggs-obsidian-theme) | `biggs` |  |
+| [Bircharoo](https://github.com/mattbirchler/bircharoo) | `bircharoo` |  |
 | [Black](https://github.com/b3h3m0th/black-obsidian-theme) | `black` |  |
 | [Black and White](https://github.com/wulflo/obsidian-BlackAndWhite) | `black-and-white` |  |
 | [blackbird](https://github.com/vanadium23/obsidian-blackbird-theme) | `blackbird` |  |
+| [Blade Runner](https://github.com/ducktapekiller/blade-runner) | `blade-runner` |  |
 | [blobob](https://github.com/kazi-aidah/blobob) | `blobob` |  |
 | [Blood Rush](https://github.com/incantatem2/Obsidian-blood-rush) | `blood-rush` |  |
 | [Blossom](https://github.com/blossomtheme/Obsidian) | `blossom` |  |
@@ -118,6 +124,7 @@
 | [Claude Notes](https://github.com/timagestuff/Claude-Notes) | `claude-notes` |  |
 | [Claude Paper](https://github.com/law-of-cycles/claude-paper-obsidian) | `claude-paper` |  |
 | [Claude Warm](https://github.com/amm10090/claude-warm-obsidian-theme) | `claude-warm` |  |
+| [Claude.md](https://github.com/2chevskii/obsidian-theme-claudemd) | `claude-md` |  |
 | [Clawdia](https://github.com/theshield2594/clawdia-obsidian-theme) | `clawdia` |  |
 | [Cloud Dancer](https://github.com/pierry/obsidian-cloud-dancer-theme) | `cloud-dancer` |  |
 | [Cobalt Peacock](https://github.com/dpavaoman/cobalt-peacock-obmd) | `cobalt-peacock` |  |
@@ -137,7 +144,7 @@
 | [Composed](https://github.com/zjie-wang/obsidian-composed) | `composed` |  |
 | [Composer](https://github.com/vran-dev/obsidian-composer) | `composer` |  |
 | [Consolas](https://github.com/pinei/obsidian-consolas-theme) | `consolas` |  |
-| [Copper Rose](https://github.com/ramenofficialgovpatsy/Cooper-Rose) | `copper-rose` |  |
+| [Copper Rose](https://github.com/ramenofficialgovpatsy/Copper-Rose) | `copper-rose` |  |
 | [Cordyceps](https://github.com/frank-pw/cordyceps) | `cordyceps` |  |
 | [Cosmic](https://github.com/kaymade/cosmic) | `cosmic` |  |
 | [Cosmic Events](https://github.com/gopeshkachhadiya/Cosmic-Events) | `cosmic-events` |  |
@@ -157,6 +164,7 @@
 | [Cybertron](https://github.com/nickmilo/Cybertron) | `cybertron` |  |
 | [Cybertron Shifted](https://github.com/jorgedmundo/cybertron-shifted) | `cybertron-shifted` |  |
 | [cybrcore](https://github.com/cybrcore/cybr-obsidian) | `cybrcore` |  |
+| [Cyriform](https://github.com/cyriusweng/cyriform-theme) | `cyriform` |  |
 | [Daily Press](https://github.com/preval85/obsidian-daily-press) | `daily-press` | Thermal receipt & newsprint aesthetic: monochrome high-contrast theme with monospace receipt typography and serif newspaper headlines. |
 | [Danxia](https://github.com/haopenglau/obsidian-danxia-theme) | `danxia` |  |
 | [Dark Castle](https://github.com/scottgriv/Dark-Castle-Obsidian) | `dark-castle` |  |
@@ -240,6 +248,7 @@
 | [FastPpuccin](https://github.com/lostviking09/obsidian-fastppuccin) | `fastppuccin` |  |
 | [Feather](https://github.com/zfmohammed/obsidian-feather) | `feather` |  |
 | [firefly](https://github.com/lazercaveman/obsidian-firefly-theme) | `firefly` |  |
+| [Firelight](https://github.com/ridusaini/obsidian-firelight) | `firelight` |  |
 | [Fjord](https://github.com/jshuntley/fjord-obsidian) | `fjord` |  |
 | [Flamingo Noir](https://github.com/jackmort/flamingo-noir) | `flamingo-noir` |  |
 | [Flatcap](https://github.com/cheycron/flatcap-obsidian) | `flatcap` |  |
@@ -339,6 +348,7 @@
 | [KXC Cipher](https://github.com/kxc-korthcore/obsidian-kxc-cipher) | `kxc-cipher` |  |
 | [Lagom](https://github.com/leslyecream/Lagom-Obsidian-Theme) | `lagom` |  |
 | [Lancer-OS](https://github.com/shaktoth/LancerOS-Obsidian-Theme) | `lancer-os` |  |
+| [Lanternwood](https://github.com/davidhurtadoai/lanternwood) | `lanternwood` |  |
 | [Lapfly](https://github.com/johncattrall/obsidian-lapfly) | `lapfly` |  |
 | [LaTeX](https://github.com/benf2004/Obsidian-LaTeX-Theme) | `latex` |  |
 | [Latsidian](https://github.com/howardzhangdqs/Latsidian) | `latsidian` | A clean LaTeX-style theme for Obsidian based on LaTeX.css |
@@ -387,6 +397,7 @@
 | [Micro Mike](https://github.com/thisthethe/MicroMike) | `micro-mike` |  |
 | [Midnight-Fjord](https://github.com/quinta0/Midnight-Fjord) | `midnight-fjord` |  |
 | [Milk Tea](https://github.com/artemislin/obsidian-milk-tea-theme) | `milk-tea` |  |
+| [Mimir](https://github.com/tommyhedgerow/obsidian-mimir-theme) | `mimir` |  |
 | [Minimal](https://github.com/kepano/obsidian-minimal) | `minimal` |  |
 | [Minimal Dracula](https://github.com/druxorey/minimal-dracula-for-obsidian) | `minimal-dracula` |  |
 | [Minimal Edge](https://github.com/hariiy-sys/Obsidian-Minimal-Edge) | `minimal-edge` |  |
@@ -397,6 +408,7 @@
 | [Mint-Breeze](https://github.com/quinta0/Mint-Breeze) | `mint-breeze` |  |
 | [Misty](https://github.com/perinchiang/obsidian-misty-theme) | `misty` |  |
 | [MistyMauve](https://github.com/ravesplash/obsidian-misty-mauve) | `mistymauve` |  |
+| [MIT Dark](https://github.com/mit-bach/mit-dark) | `mit-dark` |  |
 | [Modern Amiga Workbench 1.3 inspired](https://github.com/anthonyfitzpatrick/obsidian-theme-inspired-by-amiga-workbench-1.3) | `modern-amiga-workbench-1-3-inspired` |  |
 | [Modern Amiga Workbench 2.04 inspired](https://github.com/anthonyfitzpatrick/obsidian-theme-inspired-by-amiga-workbench-2.04) | `modern-amiga-workbench-2-04-inspired` |  |
 | [Modern Amiga Workbench 3.1 inspired](https://github.com/anthonyfitzpatrick/obsidian-theme-inspired-by-amiga-workbench-3.1) | `modern-amiga-workbench-3-1-inspired` |  |
@@ -415,12 +427,14 @@
 | [Monospace Dark](https://github.com/pearcepunisher/monospace-obsidian) | `monospace-dark` |  |
 | [moonlight](https://github.com/kartik-karz/moonlight-obsidian) | `moonlight` |  |
 | [MoreMonoColor](https://github.com/alanfgn/obsidian-more-mono-color) | `moremonocolor` |  |
+| [MoYun](https://github.com/yayii/obsidian-moyun-theme) | `moyun` |  |
 | [Mulled Wine](https://github.com/incantatem2/Obsidian-mulled-wine) | `mulled-wine` |  |
 | [MultiMuse](https://github.com/tea0s/MultiMuse-Theme) | `multimuse` |  |
 | [Museifu Basic](https://github.com/account-not-relevant/museifu-basic-theme) | `museifu-basic` |  |
 | [Mushin](https://github.com/vlad3design/Mushin) | `mushin` | A zen-inspired Obsidian theme embodying the Japanese concept of mushin - a state of no-mind, clarity, and effortless flow. Designed for deep focus and mental tranquility. |
 | [Muted-Blue](https://github.com/hasanthesyrian/Muted-Blue-Obsidian) | `muted-blue` |  |
 | [Myst](https://github.com/mulder3062/Myst) | `myst` |  |
+| [N2O Paper](https://github.com/n2osync/n2o-paper) | `n2o-paper` |  |
 | [Nebula](https://github.com/devmandalia/Nebula) | `nebula` |  |
 | [Nebulux](https://github.com/sikoso774/Nebulux) | `nebulux` |  |
 | [Neo](https://github.com/x0aa7i/obsidian-neo) | `neo` |  |
@@ -550,6 +564,7 @@
 | [Poimandres Extended](https://github.com/bastiangx/poimandres.obsidian) | `poimandres-extended` |  |
 | [Polka](https://github.com/callumhackett/obsidian_polka_theme) | `polka` |  |
 | [Pomme Notes](https://github.com/mrparalloid/pomme-notes) | `pomme-notes` |  |
+| [Porcelain](https://github.com/shayher5525/obsidian-porcelain) | `porcelain` |  |
 | [Powered by Lancer](https://github.com/sourtarte/Powered-By-Lancer) | `powered-by-lancer` |  |
 | [Powered by Lancer - Retouched](https://github.com/cloopy/Powered-by-Lancer---Retouched) | `powered-by-lancer-retouched` |  |
 | [Praxis](https://github.com/voi-tech/obsidian-praxis) | `praxis` |  |
@@ -568,12 +583,13 @@
 | [Purple Owl](https://github.com/zacharyc/purple-owl-theme) | `purple-owl` |  |
 | [purple-aurora](https://github.com/andreasstandar/Obsidian-Theme---Purple-Aurora) | `purple-aurora` |  |
 | [Pxld](https://github.com/lina674/Pxld-Obsidian-Theme) | `pxld` | This theme is inspired by pixelated games. |
-| [Qlean](https://github.com/froq0/Qlean) | `qlean` |  |
+| [Qlean](https://github.com/0froq/Qlean) | `qlean` |  |
 | [Qudian](https://github.com/sleepyzip/qudian-obsidian) | `qudian` |  |
 | [Quest Journal](https://github.com/jackers228/quest-journal-theme) | `quest-journal` |  |
 | [Quietus](https://github.com/yuanzhixiang/obsidian-theme-quietus) | `quietus` |  |
 | [Quillcode](https://github.com/theaayushpatel/quillcode) | `quillcode` |  |
 | [Radiance](https://github.com/jabarid/obsidian-radiance) | `radiance` |  |
+| [RaggioProietto](https://github.com/martinopiaggi/raggioproietto) | `raggioproietto` |  |
 | [Rain-Washed Sky](https://github.com/robertttbs/obsidian-rain-washed-sky) | `rain-washed-sky` |  |
 | [Rationale](https://github.com/davidszp/obsidian-rationale) | `rationale` |  |
 | [Ravenloft](https://github.com/circkumflexx/obsidian-ravenloft-theme) | `ravenloft` |  |
@@ -638,6 +654,7 @@
 | [Shrek is Love](https://github.com/andymdh/shrek-is-love) | `shrek-is-love` |  |
 | [Silence](https://github.com/adoveil/obsidian-silence-theme) | `silence` |  |
 | [Silver](https://github.com/wn2try/obsidian-theme-silver) | `silver` |  |
+| [Silverglass](https://github.com/davidhurtadoai/silverglass) | `silverglass` |  |
 | [Simple](https://github.com/diegoeis/simple-obsidian) | `simple` |  |
 | [Simplicity](https://github.com/thiews/obsidian-simplicity) | `simplicity` |  |
 | [Simply Colorful](https://github.com/lorenzopegorari/SimplyColorful) | `simply-colorful` |  |
@@ -646,6 +663,7 @@
 | [Sodalite](https://github.com/tomzorz/Sodalite) | `sodalite` |  |
 | [Soft Paper](https://github.com/nickmilo/soft-paper) | `soft-paper` |  |
 | [Solace](https://github.com/bhavya-dang/solace-obsidian) | `solace` |  |
+| [Solar Gradient](https://github.com/ramenofficialgovpatsy/Solar-Gradient) | `solar-gradient` |  |
 | [Solarized](https://github.com/harmtemolder/obsidian-solarized) | `solarized` |  |
 | [Soli Deo Gloria](https://github.com/godlyman-bit/SoliDeoGloria) | `soli-deo-gloria` |  |
 | [solitude](https://github.com/KyleKlus/solitude-obsidian-theme) | `solitude` |  |
@@ -659,6 +677,7 @@
 | [SpectrumPlus](https://github.com/anotherlusitano/SpectrumPlus) | `spectrumplus` |  |
 | [SpeedPpuccin](https://github.com/mogpduck/obsidian-SpeedPpuccin) | `speedppuccin` |  |
 | [Spring](https://github.com/mateushenriquegringo/spring-theme-obsidian) | `spring` |  |
+| [Spring Blossom](https://github.com/ramenofficialgovpatsy/Spring-Blossom) | `spring-blossom` |  |
 | [Spy Terminal](https://github.com/ichirofukuda/spy-terminal-theme) | `spy-terminal` |  |
 | [sQdthOne](https://github.com/keithlerner/ObsidianMDsQdthOne) | `sqdthone` |  |
 | [Srcery](https://github.com/soykindabored/srcery-obsidian) | `srcery` |  |
@@ -673,10 +692,13 @@
 | [Sunbather](https://github.com/babidisrc/obsidian-sunbather) | `sunbather` |  |
 | [Sunflex](https://github.com/sunxuecong/Sunflex) | `sunflex` |  |
 | [Superflat](https://github.com/foreverwelearn/obsidian-superflat) | `superflat` |  |
+| [Synkk Sketch Book](https://github.com/tawandajosephmutsena/synkk-sketch-book) | `synkk-sketch-book` |  |
 | [synthwave](https://github.com/marcoluzi/obsidian-synthwave) | `synthwave` |  |
 | [Synthwave '84](https://github.com/g2jose/synthwave-84-obsidian-theme) | `synthwave-84` |  |
 | [Synthwave Pro](https://github.com/robertobissanti/obsidian-synthwave-pro) | `synthwave-pro` |  |
+| [Tangerine Neue](https://github.com/mattbirchler/tangerine-neue-obsidian) | `tangerine-neue` |  |
 | [tbdl](https://github.com/ledokter/obsidian-tbdl-theme) | `tbdl` |  |
+| [Tea and Coffee](https://github.com/richardqnguyen/obsidian-tea-and-coffee) | `tea-and-coffee` |  |
 | [Tech001](https://github.com/volodinroman/obsidian-tech001-theme) | `tech001` |  |
 | [termina](https://github.com/xevrion/obsidian-termina) | `termina` |  |
 | [Terminal](https://github.com/zcysxy/Obsidian-Terminal-Theme) | `terminal` |  |
@@ -696,12 +718,14 @@
 | [Tomorrow](https://github.com/deudz/obsidian-tomorrow-theme) | `tomorrow` |  |
 | [Tomorrow Night Blue](https://github.com/packetsherpa/obsidian-tomorrow-night-blue) | `tomorrow-night-blue` |  |
 | [tomorrow-night-bright](https://github.com/gbraad-obsidian/obsidian-tomorrow-night-bright-theme) | `tomorrow-night-bright` |  |
+| [Totonio](https://github.com/guruvlk/totonio-obsidian-theme) | `totonio` |  |
 | [Trace Labs](https://github.com/humandecoded/Trace-Labs-Obsidian-Theme) | `trace-labs` | This is the GitHub theme with color modifications made for Trace Labs |
 | [traffic-lights](https://github.com/elliotboyd/obsidian-traffic-lights) | `traffic-lights` |  |
 | [Trailmark](https://github.com/joshua-walls/trailmark-theme) | `trailmark` |  |
 | [Transient](https://github.com/georgeazma/Transient) | `transient` |  |
 | [Transparent](https://github.com/oczko24/Obsidian-transparent) | `transparent` |  |
 | [True Black](https://github.com/kraasch/true-black) | `true-black` |  |
+| [Tsukuyomi](https://github.com/kuguya-ai-app-develop/tsukuyomi-Obsidian-theme) | `tsukuyomi` |  |
 | [TTRPG - Rathgar Gold](https://github.com/chrisairbrown-del/TTRPG-Rathgar-Gold-Theme) | `ttrpg-rathgar-gold` |  |
 | [Tufte](https://github.com/pleiadesm/TufteObsidian) | `tufte` |  |
 | [Typewriter](https://github.com/crashmoney/obsidian-typewriter) | `typewriter` |  |
@@ -755,6 +779,7 @@
 | [Wasp](https://github.com/santiyounger/Wasp-Obsidian-Theme) | `wasp` |  |
 | [Weave Surface](https://github.com/zhuzhige123/obsidian-weave-surface) | `weave-surface` |  |
 | [WeiYa](https://github.com/weiya9511/weiya-obsidian-theme) | `weiya` |  |
+| [Whim](https://github.com/misoren/whim) | `whim` |  |
 | [Wide View](https://github.com/jkraccoon/obsidian-wide-view) | `wide-view` |  |
 | [Wikidian](https://github.com/mz-wang/wikidian) | `wikidian` |  |
 | [Wikipedia](https://github.com/bluemoondragon07/Wikipedia-Theme) | `wikipedia` |  |
