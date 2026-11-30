@@ -4,7 +4,7 @@ Nix derivations for every [Obsidian](https://obsidian.md) community plugin and t
 automatically kept up-to-date from
 [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases).
 
-_Last updated: November 23, 2026_
+_Last updated: November 30, 2026_
 
 ---
 
@@ -52,11 +52,11 @@ nixpkgs.overlays = [
 
 | | |
 |--|--|
-| **Plugins packaged** | 11,359 |
-| **Themes packaged** | 1,113 |
-| **Total plugin downloads** | 173.1M |
-| **Most popular plugin** | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) — 9.1M |
-| **Most recently updated** | [Verbex](https://github.com/everydaymind/obsidian-verbex) — Nov 22, 2026 |
+| **Plugins packaged** | 11,709 |
+| **Themes packaged** | 1,143 |
+| **Total plugin downloads** | 175.2M |
+| **Most popular plugin** | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) — 9.2M |
+| **Most recently updated** | [Claude Note CLI](https://github.com/matthew-pot/claude-note-cli) — Nov 29, 2026 |
 
 ---
 
@@ -64,11 +64,11 @@ nixpkgs.overlays = [
 
 | Rank | Name | Package ID | Downloads | Last Updated | Description |
 |------|------|-----------|-----------|--------------|-------------|
-| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | `obsidian-excalidraw-plugin` | 9.1M | Nov 22, 2026 | Sketch Your Mind. Edit and view Excalidraw drawings. Enter the world of 4D Visual PKM. |
+| 1 | [Excalidraw](https://github.com/zsviczian/obsidian-excalidraw-plugin) | `obsidian-excalidraw-plugin` | 9.2M | Nov 22, 2026 | Sketch Your Mind. Edit and view Excalidraw drawings. Enter the world of 4D Visual PKM. |
 | 2 | [Templater](https://github.com/silentvoid13/Templater) | `templater-obsidian` | 6.3M | Nov 09, 2026 | Advanced templating and automation using handlebars-like syntax. |
 | 3 | [Dataview](https://github.com/blacksmithgu/obsidian-dataview) | `dataview` | 5.4M | Apr 07, 2025 | Complex data views for the data-obsessed. |
-| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | `obsidian-tasks-plugin` | 4.7M | Oct 16, 2026 | Track tasks across your vault. Supports due dates, recurring tasks, done dates, sub-set of checklist items, and filtering. |
-| 5 | [Copilot](https://github.com/logancyang/obsidian-copilot) | `copilot` | 3.8M | Nov 21, 2026 | Run AI agents such as Claude Code, Codex, and OpenCode inside your vault. Turn your second brain into a smart assistant that gets knowledge work done. |
+| 4 | [Tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) | `obsidian-tasks-plugin` | 4.7M | Nov 25, 2026 | Track tasks across your vault. Supports due dates, recurring tasks, done dates, sub-set of checklist items, and filtering. |
+| 5 | [Copilot](https://github.com/logancyang/obsidian-copilot) | `copilot` | 4.0M | Nov 21, 2026 | Run AI agents such as Claude Code, Codex, and OpenCode inside your vault. Turn your second brain into a smart assistant that gets knowledge work done. |
 
 ---
 
@@ -76,7 +76,7 @@ nixpkgs.overlays = [
 
 | Page | Description |
 |------|-------------|
-| [[All-Packages]] | All 11,359 plugins — alphabetical, with download stats |
-| [[All-Themes]] | All 1,113 themes — alphabetical |
+| [[All-Packages]] | All 11,709 plugins — alphabetical, with download stats |
+| [[All-Themes]] | All 1,143 themes — alphabetical |
 | [[Packages-by-Popularity]] | Plugins ranked by total downloads |
 | [[Packages-by-Last-Updated]] | Most recently updated plugins first |
